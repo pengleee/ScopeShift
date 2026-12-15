@@ -1,0 +1,4 @@
+# The versions that wrote study/results (author's environment). Python 3.12.
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.2

@@ -1,0 +1,129 @@
+item_id,split,subj_sg,subj_pl,verb_past,verb_base,article,obj_sg,obj_pl,setting
+D01,dev,kid,kids,climbed,climb,a,tree,trees,at recess
+D02,dev,tourist,tourists,visited,visit,a,museum,museums,on the trip
+D03,dev,guest,guests,signed,sign,a,card,cards,at the party
+D04,dev,student,students,read,read,a,poem,poems,in class
+D05,dev,hiker,hikers,crossed,cross,a,bridge,bridges,on the trail
+D06,dev,critic,critics,reviewed,review,a,film,films,at the festival
+D07,dev,judge,judges,tasted,taste,a,pie,pies,at the fair
+D08,dev,mechanic,mechanics,tested,test,an,engine,engines,at the workshop
+C01,conf,artist,artists,sketched,sketch,a,statue,statues,at the gallery
+C02,conf,photographer,photographers,photographed,photograph,a,tower,towers,in the old town
+C03,conf,visitor,visitors,admired,admire,a,painting,paintings,at the exhibition
+C04,conf,inspector,inspectors,checked,check,an,elevator,elevators,in the office building
+C05,conf,camper,campers,solved,solve,a,puzzle,puzzles,at the summer camp
+C06,conf,chef,chefs,praised,praise,a,recipe,recipes,at the cooking contest
+C07,conf,editor,editors,corrected,correct,a,headline,headlines,at the newspaper
+C08,conf,nurse,nurses,cleaned,clean,a,room,rooms,on the night shift
+C09,conf,gardener,gardeners,watered,water,a,plant,plants,in the greenhouse
+C10,conf,singer,singers,performed,perform,a,song,songs,at the concert
+C11,conf,technician,technicians,tuned,tune,a,piano,pianos,at the music school
+C12,conf,pilot,pilots,flew,fly,a,plane,planes,at the air show
+C13,conf,sailor,sailors,boarded,board,a,ship,ships,at the harbor
+C14,conf,driver,drivers,drove,drive,a,truck,trucks,at the depot
+C15,conf,scientist,scientists,analyzed,analyze,a,sample,samples,in the lab
+C16,conf,clerk,clerks,scanned,scan,a,document,documents,at the front desk
+C17,conf,lawyer,lawyers,examined,examine,a,contract,contracts,at the firm
+C18,conf,senator,senators,supported,support,a,bill,bills,in the last session
+C19,conf,manager,managers,rejected,reject,a,proposal,proposals,at the meeting
+C20,conf,teacher,teachers,recommended,recommend,a,book,books,at the school fair
+C21,conf,blogger,bloggers,mentioned,mention,a,restaurant,restaurants,last month
+C22,conf,reviewer,reviewers,criticized,criticize,a,novel,novels,at the book club
+C23,conf,actor,actors,memorized,memorize,a,speech,speeches,at the rehearsal
+C24,conf,interpreter,interpreters,translated,translate,a,letter,letters,at the embassy
+C25,conf,child,children,touched,touch,a,sculpture,sculptures,at the science museum
+C26,conf,player,players,kicked,kick,a,ball,balls,at practice
+C27,conf,cyclist,cyclists,rode,ride,a,trail,trails,over the weekend
+C28,conf,skier,skiers,tried,try,a,slope,slopes,at the resort
+C29,conf,swimmer,swimmers,used,use,a,lane,lanes,at the pool
+C30,conf,shopper,shoppers,entered,enter,a,store,stores,at the mall
+C31,conf,commuter,commuters,missed,miss,a,train,trains,this morning
+C32,conf,farmer,farmers,plowed,plow,a,field,fields,in the valley
+C33,conf,soldier,soldiers,guarded,guard,a,gate,gates,at the base
+C34,conf,firefighter,firefighters,inspected,inspect,a,hydrant,hydrants,on the street
+C35,conf,plumber,plumbers,measured,measure,a,pipe,pipes,in the basement
+C36,conf,architect,architects,designed,design,a,house,houses,for the competition
+C37,conf,pupil,pupils,copied,copy,a,drawing,drawings,in art class
+C38,conf,librarian,librarians,catalogued,catalogue,a,manuscript,manuscripts,in the archive
+C39,conf,juror,jurors,handled,handle,an,exhibit,exhibits,at the trial
+C40,conf,monk,monks,rang,ring,a,bell,bells,at the monastery
+C41,conf,worker,workers,lifted,lift,a,crate,crates,at the warehouse
+C42,conf,porter,porters,carried,carry,a,suitcase,suitcases,at the hotel
+C43,conf,waiter,waiters,served,serve,a,table,tables,at the banquet
+C44,conf,steward,stewards,watched,watch,an,entrance,entrances,at the stadium
+C45,conf,fan,fans,attended,attend,a,match,matches,last season
+C46,conf,dancer,dancers,learned,learn,a,routine,routines,at the studio
+C47,conf,musician,musicians,played,play,a,melody,melodies,at the recital
+C48,conf,poet,poets,recited,recite,a,verse,verses,at the reading
+C49,conf,priest,priests,blessed,bless,a,boat,boats,at the harbor festival
+C50,conf,engineer,engineers,repaired,repair,a,generator,generators,at the power plant
+C51,conf,astronomer,astronomers,observed,observe,a,comet,comets,last night
+C52,conf,geologist,geologists,mapped,map,a,cave,caves,on the expedition
+C53,conf,diver,divers,explored,explore,a,wreck,wrecks,off the coast
+C54,conf,climber,climbers,reached,reach,a,summit,summits,in the Alps
+C55,conf,hunter,hunters,followed,follow,a,track,tracks,in the forest
+C56,conf,detective,detectives,searched,search,an,apartment,apartments,during the investigation
+C57,conf,locksmith,locksmiths,picked,pick,a,lock,locks,at the convention
+C58,conf,donor,donors,funded,fund,a,clinic,clinics,last year
+C59,conf,investor,investors,toured,tour,a,factory,factories,last spring
+C60,conf,buyer,buyers,viewed,view,a,condo,condos,over the holidays
+C61,conf,baker,bakers,decorated,decorate,a,cake,cakes,at the bakery
+C62,conf,tailor,tailors,altered,alter,a,jacket,jackets,at the shop
+C63,conf,potter,potters,glazed,glaze,a,vase,vases,in the pottery class
+C64,conf,carpenter,carpenters,sanded,sand,a,door,doors,on the building site
+C65,conf,blacksmith,blacksmiths,hammered,hammer,a,blade,blades,at the forge
+C66,conf,jeweler,jewelers,appraised,appraise,a,diamond,diamonds,at the auction
+C67,conf,florist,florists,arranged,arrange,a,bouquet,bouquets,at the wedding
+C68,conf,barber,barbers,sharpened,sharpen,a,razor,razors,before opening
+C69,conf,janitor,janitors,mopped,mop,a,corridor,corridors,after the game
+C70,conf,cashier,cashiers,counted,count,a,drawer,drawers,at closing time
+C71,conf,courier,couriers,weighed,weigh,a,parcel,parcels,at the sorting center
+C72,conf,surgeon,surgeons,studied,study,an,image,images,before the operation
+C73,conf,dentist,dentists,demonstrated,demonstrate,a,technique,techniques,at the conference
+C74,conf,pharmacist,pharmacists,labeled,label,a,bottle,bottles,at the pharmacy
+C75,conf,therapist,therapists,suggested,suggest,an,exercise,exercises,in the group session
+C76,conf,coach,coaches,explained,explain,a,drill,drills,at the training camp
+C77,conf,umpire,umpires,questioned,question,a,ruling,rulings,after the final
+C78,conf,athlete,athletes,broke,break,a,record,records,at the championships
+C79,conf,runner,runners,passed,pass,a,checkpoint,checkpoints,in the marathon
+C80,conf,golfer,golfers,avoided,avoid,a,bunker,bunkers,on the back nine
+C81,conf,surfer,surfers,caught,catch,a,wave,waves,at dawn
+C82,conf,fisherman,fishermen,patched,patch,a,net,nets,at the dock
+C83,conf,scout,scouts,pitched,pitch,a,tent,tents,at the jamboree
+C84,conf,ranger,rangers,patrolled,patrol,a,canyon,canyons,in the national park
+C85,conf,captain,captains,charted,chart,a,route,routes,before the voyage
+C86,conf,astronaut,astronauts,monitored,monitor,an,experiment,experiments,on the space station
+C87,conf,programmer,programmers,debugged,debug,a,script,scripts,at the hackathon
+C88,conf,designer,designers,redrew,redraw,a,logo,logos,for the client
+C89,conf,analyst,analysts,audited,audit,an,account,accounts,at the bank
+C90,conf,accountant,accountants,approved,approve,a,budget,budgets,at the board meeting
+C91,conf,banker,bankers,financed,finance,a,project,projects,during the boom
+C92,conf,broker,brokers,advertised,advertise,a,property,properties,in the spring
+C93,conf,landlord,landlords,renovated,renovate,a,flat,flats,over the summer
+C94,conf,mayor,mayors,endorsed,endorse,a,plan,plans,at the regional forum
+C95,conf,diplomat,diplomats,drafted,draft,a,treaty,treaties,at the peace talks
+C96,conf,minister,ministers,defended,defend,a,policy,policies,in parliament
+C97,conf,activist,activists,organized,organize,a,rally,rallies,in the capital
+C98,conf,volunteer,volunteers,painted,paint,a,fence,fences,at the community center
+C99,conf,intern,interns,proofread,proofread,a,report,reports,at the agency
+C100,conf,professor,professors,graded,grade,an,essay,essays,at the end of term
+C101,conf,linguist,linguists,transcribed,transcribe,a,recording,recordings,during the fieldwork
+C102,conf,historian,historians,dated,date,a,scroll,scrolls,at the excavation
+C103,conf,archaeologist,archaeologists,restored,restore,a,mosaic,mosaics,at the dig
+C104,conf,chemist,chemists,heated,heat,a,flask,flasks,in the chemistry lab
+C105,conf,biologist,biologists,sequenced,sequence,a,genome,genomes,at the institute
+C106,conf,physicist,physicists,calibrated,calibrate,a,detector,detectors,at the collider
+C107,conf,mathematician,mathematicians,proved,prove,a,theorem,theorems,at the seminar
+C108,conf,philosopher,philosophers,attacked,attack,an,argument,arguments,at the colloquium
+C109,conf,novelist,novelists,revised,revise,a,chapter,chapters,at the retreat
+C110,conf,journalist,journalists,investigated,investigate,a,scandal,scandals,last winter
+C111,conf,publisher,publishers,promoted,promote,a,memoir,memoirs,at the trade fair
+C112,conf,comedian,comedians,told,tell,a,joke,jokes,at the club
+C113,conf,magician,magicians,revealed,reveal,a,trick,tricks,at the show
+C114,conf,juggler,jugglers,dropped,drop,a,torch,torches,at the circus
+C115,conf,acrobat,acrobats,grabbed,grab,a,rope,ropes,during the finale
+C116,conf,conductor,conductors,rehearsed,rehearse,a,symphony,symphonies,before the tour
+C117,conf,sculptor,sculptors,carved,carve,a,block,blocks,at the quarry
+C118,conf,weaver,weavers,dyed,dye,a,rug,rugs,at the market
+C119,conf,shepherd,shepherds,mended,mend,a,wall,walls,in the hills
+C120,conf,miner,miners,widened,widen,a,tunnel,tunnels,at the pit

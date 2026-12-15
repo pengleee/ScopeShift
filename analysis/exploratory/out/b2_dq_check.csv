@@ -1,0 +1,4 @@
+model,dq_mean,rounded,table_2,match
+llama3,0.958523,0.960000,0.960000,True
+qwen2.5,0.390341,0.390000,0.390000,True
+gemma3,0.467483,0.470000,0.470000,True

@@ -1,0 +1,14 @@
+{
+ "trials": 600,
+ "items": 120,
+ "contexts": [
+  "N",
+  "D1",
+  "D2",
+  "S1",
+  "S2"
+ ],
+ "plan_sha256": "da1deb1c3a004a0ff989ca9f80eb39695e909fe090d3a968bb3014eadd32da67",
+ "matches_confirm_prompts": true,
+ "note": "In the prior configuration the target sentence is not an indirect answer to the S question, so this path cannot explain Delta_prior."
+}

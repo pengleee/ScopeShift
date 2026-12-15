@@ -1,0 +1,41 @@
+# Rerun the tests and every analysis from the stored raw records.
+# Runs only when started by hand: Actions tab > Reproduce > Run workflow.
+# Read-only: nothing is committed back to the repository.
+#
+# The Python libraries are pinned to the versions that wrote study/results.
+# check_results.py and reproduce.sh compare the results with a tolerance of
+# 1e-12, because the last bits of some floats differ between machines.
+
+name: Reproduce
+
+on:
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      MPLCONFIGDIR: /tmp/matplotlib
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install -r tools/requirements-analysis.txt
+
+      - name: Run test suites
+        run: |
+          python3 -m unittest discover -s study/tests
+          python3 -m unittest discover -s analysis/exploratory/tests
+
+      - name: Verify stored analyses
+        run: python3 study/src/check_results.py
+
+      - name: Rerun every analysis and compare
+        run: sh tools/reproduce.sh

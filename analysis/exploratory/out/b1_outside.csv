@@ -1,0 +1,13 @@
+model,format,string,cells,stable,unstable,stable_below_0,stable_above_1
+llama3,raw,sg,600,573,27,6,152
+llama3,raw,pl,600,454,146,224,26
+qwen2.5,raw,sg,600,571,29,30,94
+qwen2.5,raw,pl,600,462,138,106,30
+gemma3,raw,sg,600,584,16,31,64
+gemma3,raw,pl,600,427,173,123,18
+llama3,chat,sg,600,593,7,9,83
+llama3,chat,pl,600,489,111,277,42
+qwen2.5,chat,sg,600,595,5,14,97
+qwen2.5,chat,pl,600,522,78,224,78
+gemma3,chat,sg,600,594,6,48,117
+gemma3,chat,pl,600,549,51,283,97

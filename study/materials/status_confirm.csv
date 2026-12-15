@@ -1,0 +1,201 @@
+item_id,split,subj_sg,subj_pl,verb_past,verb_base,article,obj_sg,obj_pl,setting
+C201,status_confirm,bicyclist,bicyclists,oiled,oil,a,chain,chains,in the bike shed
+C202,status_confirm,roofer,roofers,nailed,nail,a,shingle,shingles,during the restoration
+C203,status_confirm,glazier,glaziers,polished,polish,a,pane,panes,in the conservatory
+C204,status_confirm,electrician,electricians,wired,wire,a,socket,sockets,at the substation
+C205,status_confirm,welder,welders,welded,weld,a,beam,beams,in the fabrication bay
+C206,status_confirm,mason,masons,smoothed,smooth,a,slab,slabs,at the stone yard
+C207,status_confirm,painter,painters,masked,mask,a,baseboard,baseboards,before the house inspection
+C208,status_confirm,upholsterer,upholsterers,padded,pad,a,headboard,headboards,in the furniture shop
+C209,status_confirm,engraver,engravers,etched,etch,a,nameplate,nameplates,at the metalworking course
+C210,status_confirm,milliner,milliners,trimmed,trim,a,bonnet,bonnets,in the costume department
+C211,status_confirm,cobbler,cobblers,burnished,burnish,a,boot,boots,during the apprenticeship
+C212,status_confirm,woodworker,woodworkers,chamfered,chamfer,a,plank,planks,in the lumber shed
+C213,status_confirm,joiner,joiners,drilled,drill,a,post,posts,during the assembly
+C214,status_confirm,metalworker,metalworkers,bent,bend,a,rod,rods,at the workbench
+C215,status_confirm,fabricator,fabricators,soldered,solder,a,joint,joints,during the demonstration
+C216,status_confirm,seamstress,seamstresses,hemmed,hem,a,curtain,curtains,in the sewing circle
+C217,status_confirm,costumer,costumers,pinned,pin,a,cloak,cloaks,before the dress rehearsal
+C218,status_confirm,quilter,quilters,stitched,stitch,a,blanket,blankets,at the quilting bee
+C219,status_confirm,embroiderer,embroiderers,embellished,embellish,a,napkin,napkins,during the craft lesson
+C220,status_confirm,knitter,knitters,darned,darn,a,shawl,shawls,during the repair cafe
+C221,status_confirm,beekeeper,beekeepers,opened,open,a,hive,hives,in the orchard
+C222,status_confirm,herder,herders,guided,guide,a,goat,goats,in the paddock
+C223,status_confirm,rancher,ranchers,fed,feed,a,calf,calves,in the handling pen
+C224,status_confirm,zookeeper,zookeepers,brushed,brush,a,zebra,zebras,during the grooming session
+C225,status_confirm,vet,vets,bandaged,bandage,a,paw,paws,in the animal hospital
+C226,status_confirm,groomer,groomers,combed,comb,a,poodle,poodles,at the pet salon
+C227,status_confirm,birdwatcher,birdwatchers,spotted,spot,a,heron,herons,near the marsh
+C228,status_confirm,falconer,falconers,hooded,hood,a,hawk,hawks,in the mews
+C229,status_confirm,ornithologist,ornithologists,sighted,sight,a,sparrow,sparrows,at the migration station
+C230,status_confirm,naturalist,naturalists,identified,identify,a,beetle,beetles,during the nature walk
+C231,status_confirm,entomologist,entomologists,classified,classify,a,moth,moths,at the biodiversity survey
+C232,status_confirm,ecologist,ecologists,surveyed,survey,a,meadow,meadows,after the thaw
+C233,status_confirm,forester,foresters,pruned,prune,a,sapling,saplings,in the reforestation plot
+C234,status_confirm,arborist,arborists,clipped,clip,a,branch,branches,near the footpath
+C235,status_confirm,botanist,botanists,pressed,press,a,fern,ferns,during the collecting trip
+C236,status_confirm,horticulturist,horticulturists,fertilized,fertilize,a,rootstock,rootstocks,in the nursery
+C237,status_confirm,landscaper,landscapers,mulched,mulch,a,shrub,shrubs,along the driveway
+C238,status_confirm,groundskeeper,groundskeepers,raked,rake,a,lawn,lawns,on the grounds
+C239,status_confirm,conservationist,conservationists,fenced,fence,a,dune,dunes,during the coastal cleanup
+C240,status_confirm,geographer,geographers,located,locate,a,spring,springs,during the topography lesson
+C241,status_confirm,paleontologist,paleontologists,unearthed,unearth,a,fossil,fossils,at the rock exposure
+C242,status_confirm,oceanographer,oceanographers,tracked,track,a,buoy,buoys,on the research vessel
+C243,status_confirm,hydrologist,hydrologists,gauged,gauge,a,creek,creeks,after the storm
+C244,status_confirm,meteorologist,meteorologists,detected,detect,a,front,fronts,during the forecasting exercise
+C245,status_confirm,cartographer,cartographers,outlined,outline,a,peninsula,peninsulas,at the mapping session
+C246,status_confirm,navigator,navigators,marked,mark,a,waypoint,waypoints,before departure
+C247,status_confirm,surveyor,surveyors,plotted,plot,a,boundary,boundaries,during the site assessment
+C248,status_confirm,seismologist,seismologists,modeled,model,a,fault,faults,at the research center
+C249,status_confirm,demographer,demographers,estimated,estimate,a,population,populations,before the census
+C250,status_confirm,statistician,statisticians,fitted,fit,a,distribution,distributions,during the methods class
+C251,status_confirm,economist,economists,predicted,predict,a,recession,recessions,at the policy briefing
+C252,status_confirm,sociologist,sociologists,interviewed,interview,a,resident,residents,during the neighborhood survey
+C253,status_confirm,anthropologist,anthropologists,documented,document,a,custom,customs,on the research visit
+C254,status_confirm,ethnographer,ethnographers,described,describe,a,ritual,rituals,at the symposium
+C255,status_confirm,lexicographer,lexicographers,defined,define,an,idiom,idioms,during the dictionary revision
+C256,status_confirm,grammarian,grammarians,parsed,parse,a,clause,clauses,at the language course
+C257,status_confirm,logician,logicians,formalized,formalize,a,premise,premises,in the logic lesson
+C258,status_confirm,cryptographer,cryptographers,deciphered,decipher,a,cipher,ciphers,during the code challenge
+C259,status_confirm,epigrapher,epigraphers,decoded,decode,an,inscription,inscriptions,at the archaeological museum
+C260,status_confirm,philologist,philologists,annotated,annotate,a,fragment,fragments,during the manuscript session
+C261,status_confirm,copywriter,copywriters,coined,coin,a,slogan,slogans,at the brainstorming session
+C262,status_confirm,publicist,publicists,quoted,quote,a,testimonial,testimonials,during the campaign launch
+C263,status_confirm,columnist,columnists,debunked,debunk,a,rumor,rumors,in the weekly edition
+C264,status_confirm,correspondent,correspondents,covered,cover,a,stoppage,stoppages,on the morning broadcast
+C265,status_confirm,anchor,anchors,announced,announce,a,result,results,on election night
+C266,status_confirm,newscaster,newscasters,reported,report,an,outage,outages,during the bulletin
+C267,status_confirm,broadcaster,broadcasters,aired,air,a,segment,segments,in the afternoon slot
+C268,status_confirm,podcaster,podcasters,discussed,discuss,a,topic,topics,during the roundtable
+C269,status_confirm,announcer,announcers,introduced,introduce,a,contestant,contestants,at the talent show
+C270,status_confirm,commentator,commentators,highlighted,highlight,a,replay,replays,during the live feed
+C271,status_confirm,biographer,biographers,researched,research,an,episode,episodes,before writing
+C272,status_confirm,essayist,essayists,recounted,recount,an,anecdote,anecdotes,at the writers' gathering
+C273,status_confirm,lyricist,lyricists,punctuated,punctuate,a,couplet,couplets,during the songwriting lesson
+C274,status_confirm,playwright,playwrights,staged,stage,a,monologue,monologues,in the black box
+C275,status_confirm,screenwriter,screenwriters,rewrote,rewrite,a,scene,scenes,during the table read
+C276,status_confirm,typesetter,typesetters,justified,justify,a,paragraph,paragraphs,in the print room
+C277,status_confirm,bookbinder,bookbinders,bound,bind,a,volume,volumes,during the bookmaking workshop
+C278,status_confirm,illustrator,illustrators,inked,ink,a,panel,panels,during the comics course
+C279,status_confirm,animator,animators,rendered,render,a,sequence,sequences,before the screening
+C280,status_confirm,cartoonist,cartoonists,satirized,satirize,a,politician,politicians,in the magazine issue
+C281,status_confirm,pianist,pianists,improvised,improvise,a,variation,variations,during the jam session
+C282,status_confirm,violinist,violinists,interpreted,interpret,a,concerto,concertos,at the masterclass
+C283,status_confirm,drummer,drummers,repeated,repeat,a,pattern,patterns,during the percussion lesson
+C284,status_confirm,cellist,cellists,bowed,bow,a,phrase,phrases,during the sectional rehearsal
+C285,status_confirm,flautist,flautists,sustained,sustain,a,tone,tones,at the audition
+C286,status_confirm,trumpeter,trumpeters,transposed,transpose,a,fanfare,fanfares,in the band room
+C287,status_confirm,organist,organists,accompanied,accompany,a,choir,choirs,during the service
+C288,status_confirm,harpist,harpists,plucked,pluck,a,string,strings,at the conservatoire
+C289,status_confirm,percussionist,percussionists,struck,strike,a,gong,gongs,during the sound check
+C290,status_confirm,composer,composers,orchestrated,orchestrate,an,overture,overtures,on the composition course
+C291,status_confirm,arranger,arrangers,harmonized,harmonize,a,chorus,choruses,during the music tutorial
+C292,status_confirm,vocalist,vocalists,hummed,hum,a,tune,tunes,in the dressing area
+C293,status_confirm,choreographer,choreographers,adapted,adapt,a,gesture,gestures,at the dance intensive
+C294,status_confirm,puppeteer,puppeteers,animated,animate,a,marionette,marionettes,behind the stage
+C295,status_confirm,mime,mimes,mimicked,mimic,a,robot,robots,in the street performance
+C296,status_confirm,clown,clowns,balanced,balance,a,plate,plates,during the circus lesson
+C297,status_confirm,ventriloquist,ventriloquists,voiced,voice,a,character,characters,on the comedy program
+C298,status_confirm,storyteller,storytellers,narrated,narrate,a,legend,legends,around the campfire
+C299,status_confirm,emcee,emcees,acknowledged,acknowledge,a,sponsor,sponsors,at the awards ceremony
+C300,status_confirm,projectionist,projectionists,projected,project,a,slide,slides,during the lecture
+C301,status_confirm,coachman,coachmen,parked,park,a,carriage,carriages,in the courtyard
+C302,status_confirm,trucker,truckers,unloaded,unload,a,pallet,pallets,at the loading ramp
+C303,status_confirm,dispatcher,dispatchers,assigned,assign,a,cab,cabs,during the morning rush
+C304,status_confirm,busker,buskers,entertained,entertain,a,crowd,crowds,in the square
+C305,status_confirm,cabdriver,cabdrivers,transported,transport,a,passenger,passengers,during the evacuation drill
+C306,status_confirm,motorman,motormen,operated,operate,a,tram,trams,on the heritage line
+C307,status_confirm,switchman,switchmen,coupled,couple,a,wagon,wagons,in the rail yard
+C308,status_confirm,machinist,machinists,lubricated,lubricate,an,axle,axles,on the maintenance shift
+C309,status_confirm,repairman,repairmen,greased,grease,a,bearing,bearings,at the repair shed
+C310,status_confirm,ferryman,ferrymen,steered,steer,a,ferry,ferries,in the strait
+C311,status_confirm,deckhand,deckhands,secured,secure,a,lifeboat,lifeboats,during the safety drill
+C312,status_confirm,coxswain,coxswains,launched,launch,a,shell,shells,at the rowing club
+C313,status_confirm,paddler,paddlers,portaged,portage,a,canoe,canoes,at the rapids
+C314,status_confirm,kayaker,kayakers,righted,right,a,kayak,kayaks,during the recovery drill
+C315,status_confirm,oarsman,oarsmen,rowed,row,a,skiff,skiffs,around the inlet
+C316,status_confirm,yachtsman,yachtsmen,moored,moor,a,yacht,yachts,at the marina
+C317,status_confirm,boatbuilder,boatbuilders,caulked,caulk,a,hull,hulls,on the slipway
+C318,status_confirm,shipwright,shipwrights,reinforced,reinforce,a,bulkhead,bulkheads,in the dry dock
+C319,status_confirm,sailmaker,sailmakers,hoisted,hoist,a,sail,sails,during the fitting
+C320,status_confirm,rigger,riggers,fastened,fasten,a,pulley,pulleys,at the rigging station
+C321,status_confirm,boulderer,boulderers,scaled,scale,an,outcrop,outcrops,during the outdoor course
+C322,status_confirm,mountaineer,mountaineers,ascended,ascend,a,ridge,ridges,before sunrise
+C323,status_confirm,spelunker,spelunkers,descended,descend,a,shaft,shafts,during the cave rescue drill
+C324,status_confirm,trekker,trekkers,circled,circle,a,pond,ponds,on the walking holiday
+C325,status_confirm,backpacker,backpackers,noticed,notice,a,mushroom,mushrooms,on the woodland walk
+C326,status_confirm,orienteer,orienteers,consulted,consult,a,map,maps,at the navigation event
+C327,status_confirm,snowboarder,snowboarders,negotiated,negotiate,a,ramp,ramps,in the terrain park
+C328,status_confirm,skater,skaters,jumped,jump,a,hurdle,hurdles,at the skills clinic
+C329,status_confirm,gymnast,gymnasts,mounted,mount,a,vault,vaults,during the landings clinic
+C330,status_confirm,spotter,spotters,steadied,steady,a,mat,mats,in the sports hall
+C331,status_confirm,weightlifter,weightlifters,raised,raise,a,barbell,barbells,in the weight room
+C332,status_confirm,wrestler,wrestlers,gripped,grip,a,dummy,dummies,during the sparring lesson
+C333,status_confirm,boxer,boxers,punched,punch,a,bag,bags,at the boxing gym
+C334,status_confirm,archer,archers,pierced,pierce,a,target,targets,during the archery meet
+C335,status_confirm,fencer,fencers,challenged,challenge,an,opponent,opponents,during the tournament warmup
+C336,status_confirm,goalkeeper,goalkeepers,moved,move,a,cone,cones,at team tryouts
+C337,status_confirm,striker,strikers,tapped,tap,a,goalpost,goalposts,before the scrimmage
+C338,status_confirm,quarterback,quarterbacks,threw,throw,a,football,footballs,before kickoff
+C339,status_confirm,catcher,catchers,retrieved,retrieve,a,mitt,mitts,before batting practice
+C340,status_confirm,bowler,bowlers,rolled,roll,a,bowl,bowls,on the green
+C341,status_confirm,referee,referees,signaled,signal,an,infraction,infractions,during the officiating exercise
+C342,status_confirm,linesman,linesmen,flagged,flag,a,foul,fouls,near the touchline
+C343,status_confirm,scorekeeper,scorekeepers,logged,log,a,point,points,on the sideline
+C344,status_confirm,timekeeper,timekeepers,timed,time,a,lap,laps,at the track meet
+C345,status_confirm,competitor,competitors,completed,complete,a,circuit,circuits,at the fitness festival
+C346,status_confirm,entrant,entrants,scrutinized,scrutinize,a,checklist,checklists,before the deadline
+C347,status_confirm,finalist,finalists,delivered,deliver,a,presentation,presentations,at the debate tournament
+C348,status_confirm,apprentice,apprentices,assembled,assemble,a,stool,stools,during the practical exam
+C349,status_confirm,trainee,trainees,disassembled,disassemble,a,valve,valves,at the technical college
+C350,status_confirm,craftsperson,craftspeople,finished,finish,a,frame,frames,in the maker space
+C351,status_confirm,workmate,workmates,shifted,shift,a,cabinet,cabinets,during the move
+C352,status_confirm,custodian,custodians,dusted,dust,a,sill,sills,before the visitors arrived
+C353,status_confirm,housekeeper,housekeepers,vacuumed,vacuum,a,carpet,carpets,after checkout
+C354,status_confirm,caretaker,caretakers,washed,wash,a,window,windows,during the spring cleanup
+C355,status_confirm,doorman,doormen,buffed,buff,a,handrail,handrails,at the end of the shift
+C356,status_confirm,concierge,concierges,showcased,showcase,a,suite,suites,during the property walkthrough
+C357,status_confirm,houseguest,houseguests,lowered,lower,a,blind,blinds,in the morning
+C358,status_confirm,tenant,tenants,adjusted,adjust,a,thermostat,thermostats,during the cold spell
+C359,status_confirm,neighbor,neighbors,swept,sweep,a,step,steps,after the snowfall
+C360,status_confirm,homeowner,homeowners,sealed,seal,a,skylight,skylights,before the rainy season
+C361,status_confirm,optician,opticians,aligned,align,a,lens,lenses,at the dispensing counter
+C362,status_confirm,optometrist,optometrists,evaluated,evaluate,a,chart,charts,during the eyesight training
+C363,status_confirm,paramedic,paramedics,immobilized,immobilize,an,ankle,ankles,during the first aid class
+C364,status_confirm,radiographer,radiographers,positioned,position,a,phantom,phantoms,during the imaging exercise
+C365,status_confirm,orthodontist,orthodontists,tightened,tighten,a,ligature,ligatures,at the dental demonstration
+C366,status_confirm,hygienist,hygienists,rinsed,rinse,a,tray,trays,after the hygiene class
+C367,status_confirm,nutritionist,nutritionists,critiqued,critique,a,menu,menus,at the dietetic consultation
+C368,status_confirm,dietitian,dietitians,selected,select,an,option,options,during the meal planning exercise
+C369,status_confirm,counselor,counselors,addressed,address,a,concern,concerns,at the support group
+C370,status_confirm,psychologist,psychologists,administered,administer,a,questionnaire,questionnaires,during the intake period
+C371,status_confirm,psychiatrist,psychiatrists,assessed,assess,a,case,cases,at the supervision session
+C372,status_confirm,physiotherapist,physiotherapists,manipulated,manipulate,a,wrist,wrists,during the anatomy lesson
+C373,status_confirm,chiropractor,chiropractors,palpated,palpate,a,vertebra,vertebrae,during the practical assessment
+C374,status_confirm,midwife,midwives,swaddled,swaddle,a,mannequin,mannequins,at the maternity training center
+C375,status_confirm,obstetrician,obstetricians,referenced,reference,a,sonogram,sonograms,during the antenatal rotation
+C376,status_confirm,pediatrician,pediatricians,soothed,soothe,a,toddler,toddlers,in the pediatric ward
+C377,status_confirm,pathologist,pathologists,sectioned,section,a,specimen,specimens,during the microscopy practical
+C378,status_confirm,labmate,labmates,diluted,dilute,a,solution,solutions,before the practical
+C379,status_confirm,immunologist,immunologists,validated,validate,an,assay,assays,at the research unit
+C380,status_confirm,microbiologist,microbiologists,cultured,culture,an,isolate,isolates,during the quality check
+C381,status_confirm,physician,physicians,triaged,triage,a,patient,patients,in the emergency department
+C382,status_confirm,attendant,attendants,folded,fold,a,towel,towels,in the linen area
+C383,status_confirm,receptionist,receptionists,confirmed,confirm,an,appointment,appointments,during the handover
+C384,status_confirm,secretary,secretaries,scheduled,schedule,an,interview,interviews,in the planning call
+C385,status_confirm,administrator,administrators,updated,update,a,directory,directories,during the reorganization
+C386,status_confirm,registrar,registrars,verified,verify,a,credential,credentials,on registration day
+C387,status_confirm,auditor,auditors,reconciled,reconcile,a,ledger,ledgers,at year end
+C388,status_confirm,bookkeeper,bookkeepers,itemized,itemize,an,expense,expenses,before filing
+C389,status_confirm,treasurer,treasurers,authorized,authorize,a,payment,payments,during the budget hearing
+C390,status_confirm,purchaser,purchasers,requested,request,a,quote,quotes,during the procurement exercise
+C391,status_confirm,salesperson,salespeople,displayed,display,a,brochure,brochures,at the product launch
+C392,status_confirm,merchant,merchants,priced,price,an,antique,antiques,in the salesroom
+C393,status_confirm,vendor,vendors,stocked,stock,a,stall,stalls,before the street market opened
+C394,status_confirm,grocer,grocers,filled,fill,a,bin,bins,before the doors opened
+C395,status_confirm,butcher,butchers,wrapped,wrap,a,roast,roasts,at the meat counter
+C396,status_confirm,fishmonger,fishmongers,iced,ice,a,fillet,fillets,at the fish market
+C397,status_confirm,cheesemonger,cheesemongers,sliced,slice,a,wedge,wedges,during the tasting
+C398,status_confirm,winemaker,winemakers,sampled,sample,a,blend,blends,at the winery
+C399,status_confirm,brewer,brewers,stirred,stir,a,vat,vats,at the brewing demonstration
+C400,status_confirm,roaster,roasters,bagged,bag,a,batch,batches,at the coffee roastery

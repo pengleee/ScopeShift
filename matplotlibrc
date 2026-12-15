@@ -1,0 +1,4 @@
+# Matplotlib settings for study/src/report.py, read when it is run from the repository root.
+# TrueType (Type 42) fonts in the figure PDFs, so that minus signs in tick labels
+# can be copied from the paper.
+pdf.fonttype: 42

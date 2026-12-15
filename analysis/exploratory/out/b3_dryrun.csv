@@ -1,0 +1,1201 @@
+trial_id,item_id,context,prefix,continuation
+C01-N-target,C01,N,"Dana: What happened at the gallery?
+Lee:", Every artist sketched a statue.
+C01-D1-target,C01,D1,"Dana: Did each of the artists sketch something at the gallery?
+Lee:", Every artist sketched a statue.
+C01-D2-target,C01,D2,"Dana: Did all the artists sketch anything at the gallery?
+Lee:", Every artist sketched a statue.
+C01-S1-target,C01,S1,"Dana: Was there something that each of the artists sketched at the gallery?
+Lee:", Every artist sketched a statue.
+C01-S2-target,C01,S2,"Dana: Was there anything that all the artists sketched at the gallery?
+Lee:", Every artist sketched a statue.
+C02-N-target,C02,N,"Dana: What happened in the old town?
+Lee:", Every photographer photographed a tower.
+C02-D1-target,C02,D1,"Dana: Did each of the photographers photograph something in the old town?
+Lee:", Every photographer photographed a tower.
+C02-D2-target,C02,D2,"Dana: Did all the photographers photograph anything in the old town?
+Lee:", Every photographer photographed a tower.
+C02-S1-target,C02,S1,"Dana: Was there something that each of the photographers photographed in the old town?
+Lee:", Every photographer photographed a tower.
+C02-S2-target,C02,S2,"Dana: Was there anything that all the photographers photographed in the old town?
+Lee:", Every photographer photographed a tower.
+C03-N-target,C03,N,"Dana: What happened at the exhibition?
+Lee:", Every visitor admired a painting.
+C03-D1-target,C03,D1,"Dana: Did each of the visitors admire something at the exhibition?
+Lee:", Every visitor admired a painting.
+C03-D2-target,C03,D2,"Dana: Did all the visitors admire anything at the exhibition?
+Lee:", Every visitor admired a painting.
+C03-S1-target,C03,S1,"Dana: Was there something that each of the visitors admired at the exhibition?
+Lee:", Every visitor admired a painting.
+C03-S2-target,C03,S2,"Dana: Was there anything that all the visitors admired at the exhibition?
+Lee:", Every visitor admired a painting.
+C04-N-target,C04,N,"Dana: What happened in the office building?
+Lee:", Every inspector checked an elevator.
+C04-D1-target,C04,D1,"Dana: Did each of the inspectors check something in the office building?
+Lee:", Every inspector checked an elevator.
+C04-D2-target,C04,D2,"Dana: Did all the inspectors check anything in the office building?
+Lee:", Every inspector checked an elevator.
+C04-S1-target,C04,S1,"Dana: Was there something that each of the inspectors checked in the office building?
+Lee:", Every inspector checked an elevator.
+C04-S2-target,C04,S2,"Dana: Was there anything that all the inspectors checked in the office building?
+Lee:", Every inspector checked an elevator.
+C05-N-target,C05,N,"Dana: What happened at the summer camp?
+Lee:", Every camper solved a puzzle.
+C05-D1-target,C05,D1,"Dana: Did each of the campers solve something at the summer camp?
+Lee:", Every camper solved a puzzle.
+C05-D2-target,C05,D2,"Dana: Did all the campers solve anything at the summer camp?
+Lee:", Every camper solved a puzzle.
+C05-S1-target,C05,S1,"Dana: Was there something that each of the campers solved at the summer camp?
+Lee:", Every camper solved a puzzle.
+C05-S2-target,C05,S2,"Dana: Was there anything that all the campers solved at the summer camp?
+Lee:", Every camper solved a puzzle.
+C06-N-target,C06,N,"Dana: What happened at the cooking contest?
+Lee:", Every chef praised a recipe.
+C06-D1-target,C06,D1,"Dana: Did each of the chefs praise something at the cooking contest?
+Lee:", Every chef praised a recipe.
+C06-D2-target,C06,D2,"Dana: Did all the chefs praise anything at the cooking contest?
+Lee:", Every chef praised a recipe.
+C06-S1-target,C06,S1,"Dana: Was there something that each of the chefs praised at the cooking contest?
+Lee:", Every chef praised a recipe.
+C06-S2-target,C06,S2,"Dana: Was there anything that all the chefs praised at the cooking contest?
+Lee:", Every chef praised a recipe.
+C07-N-target,C07,N,"Dana: What happened at the newspaper?
+Lee:", Every editor corrected a headline.
+C07-D1-target,C07,D1,"Dana: Did each of the editors correct something at the newspaper?
+Lee:", Every editor corrected a headline.
+C07-D2-target,C07,D2,"Dana: Did all the editors correct anything at the newspaper?
+Lee:", Every editor corrected a headline.
+C07-S1-target,C07,S1,"Dana: Was there something that each of the editors corrected at the newspaper?
+Lee:", Every editor corrected a headline.
+C07-S2-target,C07,S2,"Dana: Was there anything that all the editors corrected at the newspaper?
+Lee:", Every editor corrected a headline.
+C08-N-target,C08,N,"Dana: What happened on the night shift?
+Lee:", Every nurse cleaned a room.
+C08-D1-target,C08,D1,"Dana: Did each of the nurses clean something on the night shift?
+Lee:", Every nurse cleaned a room.
+C08-D2-target,C08,D2,"Dana: Did all the nurses clean anything on the night shift?
+Lee:", Every nurse cleaned a room.
+C08-S1-target,C08,S1,"Dana: Was there something that each of the nurses cleaned on the night shift?
+Lee:", Every nurse cleaned a room.
+C08-S2-target,C08,S2,"Dana: Was there anything that all the nurses cleaned on the night shift?
+Lee:", Every nurse cleaned a room.
+C09-N-target,C09,N,"Dana: What happened in the greenhouse?
+Lee:", Every gardener watered a plant.
+C09-D1-target,C09,D1,"Dana: Did each of the gardeners water something in the greenhouse?
+Lee:", Every gardener watered a plant.
+C09-D2-target,C09,D2,"Dana: Did all the gardeners water anything in the greenhouse?
+Lee:", Every gardener watered a plant.
+C09-S1-target,C09,S1,"Dana: Was there something that each of the gardeners watered in the greenhouse?
+Lee:", Every gardener watered a plant.
+C09-S2-target,C09,S2,"Dana: Was there anything that all the gardeners watered in the greenhouse?
+Lee:", Every gardener watered a plant.
+C10-N-target,C10,N,"Dana: What happened at the concert?
+Lee:", Every singer performed a song.
+C10-D1-target,C10,D1,"Dana: Did each of the singers perform something at the concert?
+Lee:", Every singer performed a song.
+C10-D2-target,C10,D2,"Dana: Did all the singers perform anything at the concert?
+Lee:", Every singer performed a song.
+C10-S1-target,C10,S1,"Dana: Was there something that each of the singers performed at the concert?
+Lee:", Every singer performed a song.
+C10-S2-target,C10,S2,"Dana: Was there anything that all the singers performed at the concert?
+Lee:", Every singer performed a song.
+C11-N-target,C11,N,"Dana: What happened at the music school?
+Lee:", Every technician tuned a piano.
+C11-D1-target,C11,D1,"Dana: Did each of the technicians tune something at the music school?
+Lee:", Every technician tuned a piano.
+C11-D2-target,C11,D2,"Dana: Did all the technicians tune anything at the music school?
+Lee:", Every technician tuned a piano.
+C11-S1-target,C11,S1,"Dana: Was there something that each of the technicians tuned at the music school?
+Lee:", Every technician tuned a piano.
+C11-S2-target,C11,S2,"Dana: Was there anything that all the technicians tuned at the music school?
+Lee:", Every technician tuned a piano.
+C12-N-target,C12,N,"Dana: What happened at the air show?
+Lee:", Every pilot flew a plane.
+C12-D1-target,C12,D1,"Dana: Did each of the pilots fly something at the air show?
+Lee:", Every pilot flew a plane.
+C12-D2-target,C12,D2,"Dana: Did all the pilots fly anything at the air show?
+Lee:", Every pilot flew a plane.
+C12-S1-target,C12,S1,"Dana: Was there something that each of the pilots flew at the air show?
+Lee:", Every pilot flew a plane.
+C12-S2-target,C12,S2,"Dana: Was there anything that all the pilots flew at the air show?
+Lee:", Every pilot flew a plane.
+C13-N-target,C13,N,"Dana: What happened at the harbor?
+Lee:", Every sailor boarded a ship.
+C13-D1-target,C13,D1,"Dana: Did each of the sailors board something at the harbor?
+Lee:", Every sailor boarded a ship.
+C13-D2-target,C13,D2,"Dana: Did all the sailors board anything at the harbor?
+Lee:", Every sailor boarded a ship.
+C13-S1-target,C13,S1,"Dana: Was there something that each of the sailors boarded at the harbor?
+Lee:", Every sailor boarded a ship.
+C13-S2-target,C13,S2,"Dana: Was there anything that all the sailors boarded at the harbor?
+Lee:", Every sailor boarded a ship.
+C14-N-target,C14,N,"Dana: What happened at the depot?
+Lee:", Every driver drove a truck.
+C14-D1-target,C14,D1,"Dana: Did each of the drivers drive something at the depot?
+Lee:", Every driver drove a truck.
+C14-D2-target,C14,D2,"Dana: Did all the drivers drive anything at the depot?
+Lee:", Every driver drove a truck.
+C14-S1-target,C14,S1,"Dana: Was there something that each of the drivers drove at the depot?
+Lee:", Every driver drove a truck.
+C14-S2-target,C14,S2,"Dana: Was there anything that all the drivers drove at the depot?
+Lee:", Every driver drove a truck.
+C15-N-target,C15,N,"Dana: What happened in the lab?
+Lee:", Every scientist analyzed a sample.
+C15-D1-target,C15,D1,"Dana: Did each of the scientists analyze something in the lab?
+Lee:", Every scientist analyzed a sample.
+C15-D2-target,C15,D2,"Dana: Did all the scientists analyze anything in the lab?
+Lee:", Every scientist analyzed a sample.
+C15-S1-target,C15,S1,"Dana: Was there something that each of the scientists analyzed in the lab?
+Lee:", Every scientist analyzed a sample.
+C15-S2-target,C15,S2,"Dana: Was there anything that all the scientists analyzed in the lab?
+Lee:", Every scientist analyzed a sample.
+C16-N-target,C16,N,"Dana: What happened at the front desk?
+Lee:", Every clerk scanned a document.
+C16-D1-target,C16,D1,"Dana: Did each of the clerks scan something at the front desk?
+Lee:", Every clerk scanned a document.
+C16-D2-target,C16,D2,"Dana: Did all the clerks scan anything at the front desk?
+Lee:", Every clerk scanned a document.
+C16-S1-target,C16,S1,"Dana: Was there something that each of the clerks scanned at the front desk?
+Lee:", Every clerk scanned a document.
+C16-S2-target,C16,S2,"Dana: Was there anything that all the clerks scanned at the front desk?
+Lee:", Every clerk scanned a document.
+C17-N-target,C17,N,"Dana: What happened at the firm?
+Lee:", Every lawyer examined a contract.
+C17-D1-target,C17,D1,"Dana: Did each of the lawyers examine something at the firm?
+Lee:", Every lawyer examined a contract.
+C17-D2-target,C17,D2,"Dana: Did all the lawyers examine anything at the firm?
+Lee:", Every lawyer examined a contract.
+C17-S1-target,C17,S1,"Dana: Was there something that each of the lawyers examined at the firm?
+Lee:", Every lawyer examined a contract.
+C17-S2-target,C17,S2,"Dana: Was there anything that all the lawyers examined at the firm?
+Lee:", Every lawyer examined a contract.
+C18-N-target,C18,N,"Dana: What happened in the last session?
+Lee:", Every senator supported a bill.
+C18-D1-target,C18,D1,"Dana: Did each of the senators support something in the last session?
+Lee:", Every senator supported a bill.
+C18-D2-target,C18,D2,"Dana: Did all the senators support anything in the last session?
+Lee:", Every senator supported a bill.
+C18-S1-target,C18,S1,"Dana: Was there something that each of the senators supported in the last session?
+Lee:", Every senator supported a bill.
+C18-S2-target,C18,S2,"Dana: Was there anything that all the senators supported in the last session?
+Lee:", Every senator supported a bill.
+C19-N-target,C19,N,"Dana: What happened at the meeting?
+Lee:", Every manager rejected a proposal.
+C19-D1-target,C19,D1,"Dana: Did each of the managers reject something at the meeting?
+Lee:", Every manager rejected a proposal.
+C19-D2-target,C19,D2,"Dana: Did all the managers reject anything at the meeting?
+Lee:", Every manager rejected a proposal.
+C19-S1-target,C19,S1,"Dana: Was there something that each of the managers rejected at the meeting?
+Lee:", Every manager rejected a proposal.
+C19-S2-target,C19,S2,"Dana: Was there anything that all the managers rejected at the meeting?
+Lee:", Every manager rejected a proposal.
+C20-N-target,C20,N,"Dana: What happened at the school fair?
+Lee:", Every teacher recommended a book.
+C20-D1-target,C20,D1,"Dana: Did each of the teachers recommend something at the school fair?
+Lee:", Every teacher recommended a book.
+C20-D2-target,C20,D2,"Dana: Did all the teachers recommend anything at the school fair?
+Lee:", Every teacher recommended a book.
+C20-S1-target,C20,S1,"Dana: Was there something that each of the teachers recommended at the school fair?
+Lee:", Every teacher recommended a book.
+C20-S2-target,C20,S2,"Dana: Was there anything that all the teachers recommended at the school fair?
+Lee:", Every teacher recommended a book.
+C21-N-target,C21,N,"Dana: What happened last month?
+Lee:", Every blogger mentioned a restaurant.
+C21-D1-target,C21,D1,"Dana: Did each of the bloggers mention something last month?
+Lee:", Every blogger mentioned a restaurant.
+C21-D2-target,C21,D2,"Dana: Did all the bloggers mention anything last month?
+Lee:", Every blogger mentioned a restaurant.
+C21-S1-target,C21,S1,"Dana: Was there something that each of the bloggers mentioned last month?
+Lee:", Every blogger mentioned a restaurant.
+C21-S2-target,C21,S2,"Dana: Was there anything that all the bloggers mentioned last month?
+Lee:", Every blogger mentioned a restaurant.
+C22-N-target,C22,N,"Dana: What happened at the book club?
+Lee:", Every reviewer criticized a novel.
+C22-D1-target,C22,D1,"Dana: Did each of the reviewers criticize something at the book club?
+Lee:", Every reviewer criticized a novel.
+C22-D2-target,C22,D2,"Dana: Did all the reviewers criticize anything at the book club?
+Lee:", Every reviewer criticized a novel.
+C22-S1-target,C22,S1,"Dana: Was there something that each of the reviewers criticized at the book club?
+Lee:", Every reviewer criticized a novel.
+C22-S2-target,C22,S2,"Dana: Was there anything that all the reviewers criticized at the book club?
+Lee:", Every reviewer criticized a novel.
+C23-N-target,C23,N,"Dana: What happened at the rehearsal?
+Lee:", Every actor memorized a speech.
+C23-D1-target,C23,D1,"Dana: Did each of the actors memorize something at the rehearsal?
+Lee:", Every actor memorized a speech.
+C23-D2-target,C23,D2,"Dana: Did all the actors memorize anything at the rehearsal?
+Lee:", Every actor memorized a speech.
+C23-S1-target,C23,S1,"Dana: Was there something that each of the actors memorized at the rehearsal?
+Lee:", Every actor memorized a speech.
+C23-S2-target,C23,S2,"Dana: Was there anything that all the actors memorized at the rehearsal?
+Lee:", Every actor memorized a speech.
+C24-N-target,C24,N,"Dana: What happened at the embassy?
+Lee:", Every interpreter translated a letter.
+C24-D1-target,C24,D1,"Dana: Did each of the interpreters translate something at the embassy?
+Lee:", Every interpreter translated a letter.
+C24-D2-target,C24,D2,"Dana: Did all the interpreters translate anything at the embassy?
+Lee:", Every interpreter translated a letter.
+C24-S1-target,C24,S1,"Dana: Was there something that each of the interpreters translated at the embassy?
+Lee:", Every interpreter translated a letter.
+C24-S2-target,C24,S2,"Dana: Was there anything that all the interpreters translated at the embassy?
+Lee:", Every interpreter translated a letter.
+C25-N-target,C25,N,"Dana: What happened at the science museum?
+Lee:", Every child touched a sculpture.
+C25-D1-target,C25,D1,"Dana: Did each of the children touch something at the science museum?
+Lee:", Every child touched a sculpture.
+C25-D2-target,C25,D2,"Dana: Did all the children touch anything at the science museum?
+Lee:", Every child touched a sculpture.
+C25-S1-target,C25,S1,"Dana: Was there something that each of the children touched at the science museum?
+Lee:", Every child touched a sculpture.
+C25-S2-target,C25,S2,"Dana: Was there anything that all the children touched at the science museum?
+Lee:", Every child touched a sculpture.
+C26-N-target,C26,N,"Dana: What happened at practice?
+Lee:", Every player kicked a ball.
+C26-D1-target,C26,D1,"Dana: Did each of the players kick something at practice?
+Lee:", Every player kicked a ball.
+C26-D2-target,C26,D2,"Dana: Did all the players kick anything at practice?
+Lee:", Every player kicked a ball.
+C26-S1-target,C26,S1,"Dana: Was there something that each of the players kicked at practice?
+Lee:", Every player kicked a ball.
+C26-S2-target,C26,S2,"Dana: Was there anything that all the players kicked at practice?
+Lee:", Every player kicked a ball.
+C27-N-target,C27,N,"Dana: What happened over the weekend?
+Lee:", Every cyclist rode a trail.
+C27-D1-target,C27,D1,"Dana: Did each of the cyclists ride something over the weekend?
+Lee:", Every cyclist rode a trail.
+C27-D2-target,C27,D2,"Dana: Did all the cyclists ride anything over the weekend?
+Lee:", Every cyclist rode a trail.
+C27-S1-target,C27,S1,"Dana: Was there something that each of the cyclists rode over the weekend?
+Lee:", Every cyclist rode a trail.
+C27-S2-target,C27,S2,"Dana: Was there anything that all the cyclists rode over the weekend?
+Lee:", Every cyclist rode a trail.
+C28-N-target,C28,N,"Dana: What happened at the resort?
+Lee:", Every skier tried a slope.
+C28-D1-target,C28,D1,"Dana: Did each of the skiers try something at the resort?
+Lee:", Every skier tried a slope.
+C28-D2-target,C28,D2,"Dana: Did all the skiers try anything at the resort?
+Lee:", Every skier tried a slope.
+C28-S1-target,C28,S1,"Dana: Was there something that each of the skiers tried at the resort?
+Lee:", Every skier tried a slope.
+C28-S2-target,C28,S2,"Dana: Was there anything that all the skiers tried at the resort?
+Lee:", Every skier tried a slope.
+C29-N-target,C29,N,"Dana: What happened at the pool?
+Lee:", Every swimmer used a lane.
+C29-D1-target,C29,D1,"Dana: Did each of the swimmers use something at the pool?
+Lee:", Every swimmer used a lane.
+C29-D2-target,C29,D2,"Dana: Did all the swimmers use anything at the pool?
+Lee:", Every swimmer used a lane.
+C29-S1-target,C29,S1,"Dana: Was there something that each of the swimmers used at the pool?
+Lee:", Every swimmer used a lane.
+C29-S2-target,C29,S2,"Dana: Was there anything that all the swimmers used at the pool?
+Lee:", Every swimmer used a lane.
+C30-N-target,C30,N,"Dana: What happened at the mall?
+Lee:", Every shopper entered a store.
+C30-D1-target,C30,D1,"Dana: Did each of the shoppers enter something at the mall?
+Lee:", Every shopper entered a store.
+C30-D2-target,C30,D2,"Dana: Did all the shoppers enter anything at the mall?
+Lee:", Every shopper entered a store.
+C30-S1-target,C30,S1,"Dana: Was there something that each of the shoppers entered at the mall?
+Lee:", Every shopper entered a store.
+C30-S2-target,C30,S2,"Dana: Was there anything that all the shoppers entered at the mall?
+Lee:", Every shopper entered a store.
+C31-N-target,C31,N,"Dana: What happened this morning?
+Lee:", Every commuter missed a train.
+C31-D1-target,C31,D1,"Dana: Did each of the commuters miss something this morning?
+Lee:", Every commuter missed a train.
+C31-D2-target,C31,D2,"Dana: Did all the commuters miss anything this morning?
+Lee:", Every commuter missed a train.
+C31-S1-target,C31,S1,"Dana: Was there something that each of the commuters missed this morning?
+Lee:", Every commuter missed a train.
+C31-S2-target,C31,S2,"Dana: Was there anything that all the commuters missed this morning?
+Lee:", Every commuter missed a train.
+C32-N-target,C32,N,"Dana: What happened in the valley?
+Lee:", Every farmer plowed a field.
+C32-D1-target,C32,D1,"Dana: Did each of the farmers plow something in the valley?
+Lee:", Every farmer plowed a field.
+C32-D2-target,C32,D2,"Dana: Did all the farmers plow anything in the valley?
+Lee:", Every farmer plowed a field.
+C32-S1-target,C32,S1,"Dana: Was there something that each of the farmers plowed in the valley?
+Lee:", Every farmer plowed a field.
+C32-S2-target,C32,S2,"Dana: Was there anything that all the farmers plowed in the valley?
+Lee:", Every farmer plowed a field.
+C33-N-target,C33,N,"Dana: What happened at the base?
+Lee:", Every soldier guarded a gate.
+C33-D1-target,C33,D1,"Dana: Did each of the soldiers guard something at the base?
+Lee:", Every soldier guarded a gate.
+C33-D2-target,C33,D2,"Dana: Did all the soldiers guard anything at the base?
+Lee:", Every soldier guarded a gate.
+C33-S1-target,C33,S1,"Dana: Was there something that each of the soldiers guarded at the base?
+Lee:", Every soldier guarded a gate.
+C33-S2-target,C33,S2,"Dana: Was there anything that all the soldiers guarded at the base?
+Lee:", Every soldier guarded a gate.
+C34-N-target,C34,N,"Dana: What happened on the street?
+Lee:", Every firefighter inspected a hydrant.
+C34-D1-target,C34,D1,"Dana: Did each of the firefighters inspect something on the street?
+Lee:", Every firefighter inspected a hydrant.
+C34-D2-target,C34,D2,"Dana: Did all the firefighters inspect anything on the street?
+Lee:", Every firefighter inspected a hydrant.
+C34-S1-target,C34,S1,"Dana: Was there something that each of the firefighters inspected on the street?
+Lee:", Every firefighter inspected a hydrant.
+C34-S2-target,C34,S2,"Dana: Was there anything that all the firefighters inspected on the street?
+Lee:", Every firefighter inspected a hydrant.
+C35-N-target,C35,N,"Dana: What happened in the basement?
+Lee:", Every plumber measured a pipe.
+C35-D1-target,C35,D1,"Dana: Did each of the plumbers measure something in the basement?
+Lee:", Every plumber measured a pipe.
+C35-D2-target,C35,D2,"Dana: Did all the plumbers measure anything in the basement?
+Lee:", Every plumber measured a pipe.
+C35-S1-target,C35,S1,"Dana: Was there something that each of the plumbers measured in the basement?
+Lee:", Every plumber measured a pipe.
+C35-S2-target,C35,S2,"Dana: Was there anything that all the plumbers measured in the basement?
+Lee:", Every plumber measured a pipe.
+C36-N-target,C36,N,"Dana: What happened for the competition?
+Lee:", Every architect designed a house.
+C36-D1-target,C36,D1,"Dana: Did each of the architects design something for the competition?
+Lee:", Every architect designed a house.
+C36-D2-target,C36,D2,"Dana: Did all the architects design anything for the competition?
+Lee:", Every architect designed a house.
+C36-S1-target,C36,S1,"Dana: Was there something that each of the architects designed for the competition?
+Lee:", Every architect designed a house.
+C36-S2-target,C36,S2,"Dana: Was there anything that all the architects designed for the competition?
+Lee:", Every architect designed a house.
+C37-N-target,C37,N,"Dana: What happened in art class?
+Lee:", Every pupil copied a drawing.
+C37-D1-target,C37,D1,"Dana: Did each of the pupils copy something in art class?
+Lee:", Every pupil copied a drawing.
+C37-D2-target,C37,D2,"Dana: Did all the pupils copy anything in art class?
+Lee:", Every pupil copied a drawing.
+C37-S1-target,C37,S1,"Dana: Was there something that each of the pupils copied in art class?
+Lee:", Every pupil copied a drawing.
+C37-S2-target,C37,S2,"Dana: Was there anything that all the pupils copied in art class?
+Lee:", Every pupil copied a drawing.
+C38-N-target,C38,N,"Dana: What happened in the archive?
+Lee:", Every librarian catalogued a manuscript.
+C38-D1-target,C38,D1,"Dana: Did each of the librarians catalogue something in the archive?
+Lee:", Every librarian catalogued a manuscript.
+C38-D2-target,C38,D2,"Dana: Did all the librarians catalogue anything in the archive?
+Lee:", Every librarian catalogued a manuscript.
+C38-S1-target,C38,S1,"Dana: Was there something that each of the librarians catalogued in the archive?
+Lee:", Every librarian catalogued a manuscript.
+C38-S2-target,C38,S2,"Dana: Was there anything that all the librarians catalogued in the archive?
+Lee:", Every librarian catalogued a manuscript.
+C39-N-target,C39,N,"Dana: What happened at the trial?
+Lee:", Every juror handled an exhibit.
+C39-D1-target,C39,D1,"Dana: Did each of the jurors handle something at the trial?
+Lee:", Every juror handled an exhibit.
+C39-D2-target,C39,D2,"Dana: Did all the jurors handle anything at the trial?
+Lee:", Every juror handled an exhibit.
+C39-S1-target,C39,S1,"Dana: Was there something that each of the jurors handled at the trial?
+Lee:", Every juror handled an exhibit.
+C39-S2-target,C39,S2,"Dana: Was there anything that all the jurors handled at the trial?
+Lee:", Every juror handled an exhibit.
+C40-N-target,C40,N,"Dana: What happened at the monastery?
+Lee:", Every monk rang a bell.
+C40-D1-target,C40,D1,"Dana: Did each of the monks ring something at the monastery?
+Lee:", Every monk rang a bell.
+C40-D2-target,C40,D2,"Dana: Did all the monks ring anything at the monastery?
+Lee:", Every monk rang a bell.
+C40-S1-target,C40,S1,"Dana: Was there something that each of the monks rang at the monastery?
+Lee:", Every monk rang a bell.
+C40-S2-target,C40,S2,"Dana: Was there anything that all the monks rang at the monastery?
+Lee:", Every monk rang a bell.
+C41-N-target,C41,N,"Dana: What happened at the warehouse?
+Lee:", Every worker lifted a crate.
+C41-D1-target,C41,D1,"Dana: Did each of the workers lift something at the warehouse?
+Lee:", Every worker lifted a crate.
+C41-D2-target,C41,D2,"Dana: Did all the workers lift anything at the warehouse?
+Lee:", Every worker lifted a crate.
+C41-S1-target,C41,S1,"Dana: Was there something that each of the workers lifted at the warehouse?
+Lee:", Every worker lifted a crate.
+C41-S2-target,C41,S2,"Dana: Was there anything that all the workers lifted at the warehouse?
+Lee:", Every worker lifted a crate.
+C42-N-target,C42,N,"Dana: What happened at the hotel?
+Lee:", Every porter carried a suitcase.
+C42-D1-target,C42,D1,"Dana: Did each of the porters carry something at the hotel?
+Lee:", Every porter carried a suitcase.
+C42-D2-target,C42,D2,"Dana: Did all the porters carry anything at the hotel?
+Lee:", Every porter carried a suitcase.
+C42-S1-target,C42,S1,"Dana: Was there something that each of the porters carried at the hotel?
+Lee:", Every porter carried a suitcase.
+C42-S2-target,C42,S2,"Dana: Was there anything that all the porters carried at the hotel?
+Lee:", Every porter carried a suitcase.
+C43-N-target,C43,N,"Dana: What happened at the banquet?
+Lee:", Every waiter served a table.
+C43-D1-target,C43,D1,"Dana: Did each of the waiters serve something at the banquet?
+Lee:", Every waiter served a table.
+C43-D2-target,C43,D2,"Dana: Did all the waiters serve anything at the banquet?
+Lee:", Every waiter served a table.
+C43-S1-target,C43,S1,"Dana: Was there something that each of the waiters served at the banquet?
+Lee:", Every waiter served a table.
+C43-S2-target,C43,S2,"Dana: Was there anything that all the waiters served at the banquet?
+Lee:", Every waiter served a table.
+C44-N-target,C44,N,"Dana: What happened at the stadium?
+Lee:", Every steward watched an entrance.
+C44-D1-target,C44,D1,"Dana: Did each of the stewards watch something at the stadium?
+Lee:", Every steward watched an entrance.
+C44-D2-target,C44,D2,"Dana: Did all the stewards watch anything at the stadium?
+Lee:", Every steward watched an entrance.
+C44-S1-target,C44,S1,"Dana: Was there something that each of the stewards watched at the stadium?
+Lee:", Every steward watched an entrance.
+C44-S2-target,C44,S2,"Dana: Was there anything that all the stewards watched at the stadium?
+Lee:", Every steward watched an entrance.
+C45-N-target,C45,N,"Dana: What happened last season?
+Lee:", Every fan attended a match.
+C45-D1-target,C45,D1,"Dana: Did each of the fans attend something last season?
+Lee:", Every fan attended a match.
+C45-D2-target,C45,D2,"Dana: Did all the fans attend anything last season?
+Lee:", Every fan attended a match.
+C45-S1-target,C45,S1,"Dana: Was there something that each of the fans attended last season?
+Lee:", Every fan attended a match.
+C45-S2-target,C45,S2,"Dana: Was there anything that all the fans attended last season?
+Lee:", Every fan attended a match.
+C46-N-target,C46,N,"Dana: What happened at the studio?
+Lee:", Every dancer learned a routine.
+C46-D1-target,C46,D1,"Dana: Did each of the dancers learn something at the studio?
+Lee:", Every dancer learned a routine.
+C46-D2-target,C46,D2,"Dana: Did all the dancers learn anything at the studio?
+Lee:", Every dancer learned a routine.
+C46-S1-target,C46,S1,"Dana: Was there something that each of the dancers learned at the studio?
+Lee:", Every dancer learned a routine.
+C46-S2-target,C46,S2,"Dana: Was there anything that all the dancers learned at the studio?
+Lee:", Every dancer learned a routine.
+C47-N-target,C47,N,"Dana: What happened at the recital?
+Lee:", Every musician played a melody.
+C47-D1-target,C47,D1,"Dana: Did each of the musicians play something at the recital?
+Lee:", Every musician played a melody.
+C47-D2-target,C47,D2,"Dana: Did all the musicians play anything at the recital?
+Lee:", Every musician played a melody.
+C47-S1-target,C47,S1,"Dana: Was there something that each of the musicians played at the recital?
+Lee:", Every musician played a melody.
+C47-S2-target,C47,S2,"Dana: Was there anything that all the musicians played at the recital?
+Lee:", Every musician played a melody.
+C48-N-target,C48,N,"Dana: What happened at the reading?
+Lee:", Every poet recited a verse.
+C48-D1-target,C48,D1,"Dana: Did each of the poets recite something at the reading?
+Lee:", Every poet recited a verse.
+C48-D2-target,C48,D2,"Dana: Did all the poets recite anything at the reading?
+Lee:", Every poet recited a verse.
+C48-S1-target,C48,S1,"Dana: Was there something that each of the poets recited at the reading?
+Lee:", Every poet recited a verse.
+C48-S2-target,C48,S2,"Dana: Was there anything that all the poets recited at the reading?
+Lee:", Every poet recited a verse.
+C49-N-target,C49,N,"Dana: What happened at the harbor festival?
+Lee:", Every priest blessed a boat.
+C49-D1-target,C49,D1,"Dana: Did each of the priests bless something at the harbor festival?
+Lee:", Every priest blessed a boat.
+C49-D2-target,C49,D2,"Dana: Did all the priests bless anything at the harbor festival?
+Lee:", Every priest blessed a boat.
+C49-S1-target,C49,S1,"Dana: Was there something that each of the priests blessed at the harbor festival?
+Lee:", Every priest blessed a boat.
+C49-S2-target,C49,S2,"Dana: Was there anything that all the priests blessed at the harbor festival?
+Lee:", Every priest blessed a boat.
+C50-N-target,C50,N,"Dana: What happened at the power plant?
+Lee:", Every engineer repaired a generator.
+C50-D1-target,C50,D1,"Dana: Did each of the engineers repair something at the power plant?
+Lee:", Every engineer repaired a generator.
+C50-D2-target,C50,D2,"Dana: Did all the engineers repair anything at the power plant?
+Lee:", Every engineer repaired a generator.
+C50-S1-target,C50,S1,"Dana: Was there something that each of the engineers repaired at the power plant?
+Lee:", Every engineer repaired a generator.
+C50-S2-target,C50,S2,"Dana: Was there anything that all the engineers repaired at the power plant?
+Lee:", Every engineer repaired a generator.
+C51-N-target,C51,N,"Dana: What happened last night?
+Lee:", Every astronomer observed a comet.
+C51-D1-target,C51,D1,"Dana: Did each of the astronomers observe something last night?
+Lee:", Every astronomer observed a comet.
+C51-D2-target,C51,D2,"Dana: Did all the astronomers observe anything last night?
+Lee:", Every astronomer observed a comet.
+C51-S1-target,C51,S1,"Dana: Was there something that each of the astronomers observed last night?
+Lee:", Every astronomer observed a comet.
+C51-S2-target,C51,S2,"Dana: Was there anything that all the astronomers observed last night?
+Lee:", Every astronomer observed a comet.
+C52-N-target,C52,N,"Dana: What happened on the expedition?
+Lee:", Every geologist mapped a cave.
+C52-D1-target,C52,D1,"Dana: Did each of the geologists map something on the expedition?
+Lee:", Every geologist mapped a cave.
+C52-D2-target,C52,D2,"Dana: Did all the geologists map anything on the expedition?
+Lee:", Every geologist mapped a cave.
+C52-S1-target,C52,S1,"Dana: Was there something that each of the geologists mapped on the expedition?
+Lee:", Every geologist mapped a cave.
+C52-S2-target,C52,S2,"Dana: Was there anything that all the geologists mapped on the expedition?
+Lee:", Every geologist mapped a cave.
+C53-N-target,C53,N,"Dana: What happened off the coast?
+Lee:", Every diver explored a wreck.
+C53-D1-target,C53,D1,"Dana: Did each of the divers explore something off the coast?
+Lee:", Every diver explored a wreck.
+C53-D2-target,C53,D2,"Dana: Did all the divers explore anything off the coast?
+Lee:", Every diver explored a wreck.
+C53-S1-target,C53,S1,"Dana: Was there something that each of the divers explored off the coast?
+Lee:", Every diver explored a wreck.
+C53-S2-target,C53,S2,"Dana: Was there anything that all the divers explored off the coast?
+Lee:", Every diver explored a wreck.
+C54-N-target,C54,N,"Dana: What happened in the Alps?
+Lee:", Every climber reached a summit.
+C54-D1-target,C54,D1,"Dana: Did each of the climbers reach something in the Alps?
+Lee:", Every climber reached a summit.
+C54-D2-target,C54,D2,"Dana: Did all the climbers reach anything in the Alps?
+Lee:", Every climber reached a summit.
+C54-S1-target,C54,S1,"Dana: Was there something that each of the climbers reached in the Alps?
+Lee:", Every climber reached a summit.
+C54-S2-target,C54,S2,"Dana: Was there anything that all the climbers reached in the Alps?
+Lee:", Every climber reached a summit.
+C55-N-target,C55,N,"Dana: What happened in the forest?
+Lee:", Every hunter followed a track.
+C55-D1-target,C55,D1,"Dana: Did each of the hunters follow something in the forest?
+Lee:", Every hunter followed a track.
+C55-D2-target,C55,D2,"Dana: Did all the hunters follow anything in the forest?
+Lee:", Every hunter followed a track.
+C55-S1-target,C55,S1,"Dana: Was there something that each of the hunters followed in the forest?
+Lee:", Every hunter followed a track.
+C55-S2-target,C55,S2,"Dana: Was there anything that all the hunters followed in the forest?
+Lee:", Every hunter followed a track.
+C56-N-target,C56,N,"Dana: What happened during the investigation?
+Lee:", Every detective searched an apartment.
+C56-D1-target,C56,D1,"Dana: Did each of the detectives search something during the investigation?
+Lee:", Every detective searched an apartment.
+C56-D2-target,C56,D2,"Dana: Did all the detectives search anything during the investigation?
+Lee:", Every detective searched an apartment.
+C56-S1-target,C56,S1,"Dana: Was there something that each of the detectives searched during the investigation?
+Lee:", Every detective searched an apartment.
+C56-S2-target,C56,S2,"Dana: Was there anything that all the detectives searched during the investigation?
+Lee:", Every detective searched an apartment.
+C57-N-target,C57,N,"Dana: What happened at the convention?
+Lee:", Every locksmith picked a lock.
+C57-D1-target,C57,D1,"Dana: Did each of the locksmiths pick something at the convention?
+Lee:", Every locksmith picked a lock.
+C57-D2-target,C57,D2,"Dana: Did all the locksmiths pick anything at the convention?
+Lee:", Every locksmith picked a lock.
+C57-S1-target,C57,S1,"Dana: Was there something that each of the locksmiths picked at the convention?
+Lee:", Every locksmith picked a lock.
+C57-S2-target,C57,S2,"Dana: Was there anything that all the locksmiths picked at the convention?
+Lee:", Every locksmith picked a lock.
+C58-N-target,C58,N,"Dana: What happened last year?
+Lee:", Every donor funded a clinic.
+C58-D1-target,C58,D1,"Dana: Did each of the donors fund something last year?
+Lee:", Every donor funded a clinic.
+C58-D2-target,C58,D2,"Dana: Did all the donors fund anything last year?
+Lee:", Every donor funded a clinic.
+C58-S1-target,C58,S1,"Dana: Was there something that each of the donors funded last year?
+Lee:", Every donor funded a clinic.
+C58-S2-target,C58,S2,"Dana: Was there anything that all the donors funded last year?
+Lee:", Every donor funded a clinic.
+C59-N-target,C59,N,"Dana: What happened last spring?
+Lee:", Every investor toured a factory.
+C59-D1-target,C59,D1,"Dana: Did each of the investors tour something last spring?
+Lee:", Every investor toured a factory.
+C59-D2-target,C59,D2,"Dana: Did all the investors tour anything last spring?
+Lee:", Every investor toured a factory.
+C59-S1-target,C59,S1,"Dana: Was there something that each of the investors toured last spring?
+Lee:", Every investor toured a factory.
+C59-S2-target,C59,S2,"Dana: Was there anything that all the investors toured last spring?
+Lee:", Every investor toured a factory.
+C60-N-target,C60,N,"Dana: What happened over the holidays?
+Lee:", Every buyer viewed a condo.
+C60-D1-target,C60,D1,"Dana: Did each of the buyers view something over the holidays?
+Lee:", Every buyer viewed a condo.
+C60-D2-target,C60,D2,"Dana: Did all the buyers view anything over the holidays?
+Lee:", Every buyer viewed a condo.
+C60-S1-target,C60,S1,"Dana: Was there something that each of the buyers viewed over the holidays?
+Lee:", Every buyer viewed a condo.
+C60-S2-target,C60,S2,"Dana: Was there anything that all the buyers viewed over the holidays?
+Lee:", Every buyer viewed a condo.
+C61-N-target,C61,N,"Dana: What happened at the bakery?
+Lee:", Every baker decorated a cake.
+C61-D1-target,C61,D1,"Dana: Did each of the bakers decorate something at the bakery?
+Lee:", Every baker decorated a cake.
+C61-D2-target,C61,D2,"Dana: Did all the bakers decorate anything at the bakery?
+Lee:", Every baker decorated a cake.
+C61-S1-target,C61,S1,"Dana: Was there something that each of the bakers decorated at the bakery?
+Lee:", Every baker decorated a cake.
+C61-S2-target,C61,S2,"Dana: Was there anything that all the bakers decorated at the bakery?
+Lee:", Every baker decorated a cake.
+C62-N-target,C62,N,"Dana: What happened at the shop?
+Lee:", Every tailor altered a jacket.
+C62-D1-target,C62,D1,"Dana: Did each of the tailors alter something at the shop?
+Lee:", Every tailor altered a jacket.
+C62-D2-target,C62,D2,"Dana: Did all the tailors alter anything at the shop?
+Lee:", Every tailor altered a jacket.
+C62-S1-target,C62,S1,"Dana: Was there something that each of the tailors altered at the shop?
+Lee:", Every tailor altered a jacket.
+C62-S2-target,C62,S2,"Dana: Was there anything that all the tailors altered at the shop?
+Lee:", Every tailor altered a jacket.
+C63-N-target,C63,N,"Dana: What happened in the pottery class?
+Lee:", Every potter glazed a vase.
+C63-D1-target,C63,D1,"Dana: Did each of the potters glaze something in the pottery class?
+Lee:", Every potter glazed a vase.
+C63-D2-target,C63,D2,"Dana: Did all the potters glaze anything in the pottery class?
+Lee:", Every potter glazed a vase.
+C63-S1-target,C63,S1,"Dana: Was there something that each of the potters glazed in the pottery class?
+Lee:", Every potter glazed a vase.
+C63-S2-target,C63,S2,"Dana: Was there anything that all the potters glazed in the pottery class?
+Lee:", Every potter glazed a vase.
+C64-N-target,C64,N,"Dana: What happened on the building site?
+Lee:", Every carpenter sanded a door.
+C64-D1-target,C64,D1,"Dana: Did each of the carpenters sand something on the building site?
+Lee:", Every carpenter sanded a door.
+C64-D2-target,C64,D2,"Dana: Did all the carpenters sand anything on the building site?
+Lee:", Every carpenter sanded a door.
+C64-S1-target,C64,S1,"Dana: Was there something that each of the carpenters sanded on the building site?
+Lee:", Every carpenter sanded a door.
+C64-S2-target,C64,S2,"Dana: Was there anything that all the carpenters sanded on the building site?
+Lee:", Every carpenter sanded a door.
+C65-N-target,C65,N,"Dana: What happened at the forge?
+Lee:", Every blacksmith hammered a blade.
+C65-D1-target,C65,D1,"Dana: Did each of the blacksmiths hammer something at the forge?
+Lee:", Every blacksmith hammered a blade.
+C65-D2-target,C65,D2,"Dana: Did all the blacksmiths hammer anything at the forge?
+Lee:", Every blacksmith hammered a blade.
+C65-S1-target,C65,S1,"Dana: Was there something that each of the blacksmiths hammered at the forge?
+Lee:", Every blacksmith hammered a blade.
+C65-S2-target,C65,S2,"Dana: Was there anything that all the blacksmiths hammered at the forge?
+Lee:", Every blacksmith hammered a blade.
+C66-N-target,C66,N,"Dana: What happened at the auction?
+Lee:", Every jeweler appraised a diamond.
+C66-D1-target,C66,D1,"Dana: Did each of the jewelers appraise something at the auction?
+Lee:", Every jeweler appraised a diamond.
+C66-D2-target,C66,D2,"Dana: Did all the jewelers appraise anything at the auction?
+Lee:", Every jeweler appraised a diamond.
+C66-S1-target,C66,S1,"Dana: Was there something that each of the jewelers appraised at the auction?
+Lee:", Every jeweler appraised a diamond.
+C66-S2-target,C66,S2,"Dana: Was there anything that all the jewelers appraised at the auction?
+Lee:", Every jeweler appraised a diamond.
+C67-N-target,C67,N,"Dana: What happened at the wedding?
+Lee:", Every florist arranged a bouquet.
+C67-D1-target,C67,D1,"Dana: Did each of the florists arrange something at the wedding?
+Lee:", Every florist arranged a bouquet.
+C67-D2-target,C67,D2,"Dana: Did all the florists arrange anything at the wedding?
+Lee:", Every florist arranged a bouquet.
+C67-S1-target,C67,S1,"Dana: Was there something that each of the florists arranged at the wedding?
+Lee:", Every florist arranged a bouquet.
+C67-S2-target,C67,S2,"Dana: Was there anything that all the florists arranged at the wedding?
+Lee:", Every florist arranged a bouquet.
+C68-N-target,C68,N,"Dana: What happened before opening?
+Lee:", Every barber sharpened a razor.
+C68-D1-target,C68,D1,"Dana: Did each of the barbers sharpen something before opening?
+Lee:", Every barber sharpened a razor.
+C68-D2-target,C68,D2,"Dana: Did all the barbers sharpen anything before opening?
+Lee:", Every barber sharpened a razor.
+C68-S1-target,C68,S1,"Dana: Was there something that each of the barbers sharpened before opening?
+Lee:", Every barber sharpened a razor.
+C68-S2-target,C68,S2,"Dana: Was there anything that all the barbers sharpened before opening?
+Lee:", Every barber sharpened a razor.
+C69-N-target,C69,N,"Dana: What happened after the game?
+Lee:", Every janitor mopped a corridor.
+C69-D1-target,C69,D1,"Dana: Did each of the janitors mop something after the game?
+Lee:", Every janitor mopped a corridor.
+C69-D2-target,C69,D2,"Dana: Did all the janitors mop anything after the game?
+Lee:", Every janitor mopped a corridor.
+C69-S1-target,C69,S1,"Dana: Was there something that each of the janitors mopped after the game?
+Lee:", Every janitor mopped a corridor.
+C69-S2-target,C69,S2,"Dana: Was there anything that all the janitors mopped after the game?
+Lee:", Every janitor mopped a corridor.
+C70-N-target,C70,N,"Dana: What happened at closing time?
+Lee:", Every cashier counted a drawer.
+C70-D1-target,C70,D1,"Dana: Did each of the cashiers count something at closing time?
+Lee:", Every cashier counted a drawer.
+C70-D2-target,C70,D2,"Dana: Did all the cashiers count anything at closing time?
+Lee:", Every cashier counted a drawer.
+C70-S1-target,C70,S1,"Dana: Was there something that each of the cashiers counted at closing time?
+Lee:", Every cashier counted a drawer.
+C70-S2-target,C70,S2,"Dana: Was there anything that all the cashiers counted at closing time?
+Lee:", Every cashier counted a drawer.
+C71-N-target,C71,N,"Dana: What happened at the sorting center?
+Lee:", Every courier weighed a parcel.
+C71-D1-target,C71,D1,"Dana: Did each of the couriers weigh something at the sorting center?
+Lee:", Every courier weighed a parcel.
+C71-D2-target,C71,D2,"Dana: Did all the couriers weigh anything at the sorting center?
+Lee:", Every courier weighed a parcel.
+C71-S1-target,C71,S1,"Dana: Was there something that each of the couriers weighed at the sorting center?
+Lee:", Every courier weighed a parcel.
+C71-S2-target,C71,S2,"Dana: Was there anything that all the couriers weighed at the sorting center?
+Lee:", Every courier weighed a parcel.
+C72-N-target,C72,N,"Dana: What happened before the operation?
+Lee:", Every surgeon studied an image.
+C72-D1-target,C72,D1,"Dana: Did each of the surgeons study something before the operation?
+Lee:", Every surgeon studied an image.
+C72-D2-target,C72,D2,"Dana: Did all the surgeons study anything before the operation?
+Lee:", Every surgeon studied an image.
+C72-S1-target,C72,S1,"Dana: Was there something that each of the surgeons studied before the operation?
+Lee:", Every surgeon studied an image.
+C72-S2-target,C72,S2,"Dana: Was there anything that all the surgeons studied before the operation?
+Lee:", Every surgeon studied an image.
+C73-N-target,C73,N,"Dana: What happened at the conference?
+Lee:", Every dentist demonstrated a technique.
+C73-D1-target,C73,D1,"Dana: Did each of the dentists demonstrate something at the conference?
+Lee:", Every dentist demonstrated a technique.
+C73-D2-target,C73,D2,"Dana: Did all the dentists demonstrate anything at the conference?
+Lee:", Every dentist demonstrated a technique.
+C73-S1-target,C73,S1,"Dana: Was there something that each of the dentists demonstrated at the conference?
+Lee:", Every dentist demonstrated a technique.
+C73-S2-target,C73,S2,"Dana: Was there anything that all the dentists demonstrated at the conference?
+Lee:", Every dentist demonstrated a technique.
+C74-N-target,C74,N,"Dana: What happened at the pharmacy?
+Lee:", Every pharmacist labeled a bottle.
+C74-D1-target,C74,D1,"Dana: Did each of the pharmacists label something at the pharmacy?
+Lee:", Every pharmacist labeled a bottle.
+C74-D2-target,C74,D2,"Dana: Did all the pharmacists label anything at the pharmacy?
+Lee:", Every pharmacist labeled a bottle.
+C74-S1-target,C74,S1,"Dana: Was there something that each of the pharmacists labeled at the pharmacy?
+Lee:", Every pharmacist labeled a bottle.
+C74-S2-target,C74,S2,"Dana: Was there anything that all the pharmacists labeled at the pharmacy?
+Lee:", Every pharmacist labeled a bottle.
+C75-N-target,C75,N,"Dana: What happened in the group session?
+Lee:", Every therapist suggested an exercise.
+C75-D1-target,C75,D1,"Dana: Did each of the therapists suggest something in the group session?
+Lee:", Every therapist suggested an exercise.
+C75-D2-target,C75,D2,"Dana: Did all the therapists suggest anything in the group session?
+Lee:", Every therapist suggested an exercise.
+C75-S1-target,C75,S1,"Dana: Was there something that each of the therapists suggested in the group session?
+Lee:", Every therapist suggested an exercise.
+C75-S2-target,C75,S2,"Dana: Was there anything that all the therapists suggested in the group session?
+Lee:", Every therapist suggested an exercise.
+C76-N-target,C76,N,"Dana: What happened at the training camp?
+Lee:", Every coach explained a drill.
+C76-D1-target,C76,D1,"Dana: Did each of the coaches explain something at the training camp?
+Lee:", Every coach explained a drill.
+C76-D2-target,C76,D2,"Dana: Did all the coaches explain anything at the training camp?
+Lee:", Every coach explained a drill.
+C76-S1-target,C76,S1,"Dana: Was there something that each of the coaches explained at the training camp?
+Lee:", Every coach explained a drill.
+C76-S2-target,C76,S2,"Dana: Was there anything that all the coaches explained at the training camp?
+Lee:", Every coach explained a drill.
+C77-N-target,C77,N,"Dana: What happened after the final?
+Lee:", Every umpire questioned a ruling.
+C77-D1-target,C77,D1,"Dana: Did each of the umpires question something after the final?
+Lee:", Every umpire questioned a ruling.
+C77-D2-target,C77,D2,"Dana: Did all the umpires question anything after the final?
+Lee:", Every umpire questioned a ruling.
+C77-S1-target,C77,S1,"Dana: Was there something that each of the umpires questioned after the final?
+Lee:", Every umpire questioned a ruling.
+C77-S2-target,C77,S2,"Dana: Was there anything that all the umpires questioned after the final?
+Lee:", Every umpire questioned a ruling.
+C78-N-target,C78,N,"Dana: What happened at the championships?
+Lee:", Every athlete broke a record.
+C78-D1-target,C78,D1,"Dana: Did each of the athletes break something at the championships?
+Lee:", Every athlete broke a record.
+C78-D2-target,C78,D2,"Dana: Did all the athletes break anything at the championships?
+Lee:", Every athlete broke a record.
+C78-S1-target,C78,S1,"Dana: Was there something that each of the athletes broke at the championships?
+Lee:", Every athlete broke a record.
+C78-S2-target,C78,S2,"Dana: Was there anything that all the athletes broke at the championships?
+Lee:", Every athlete broke a record.
+C79-N-target,C79,N,"Dana: What happened in the marathon?
+Lee:", Every runner passed a checkpoint.
+C79-D1-target,C79,D1,"Dana: Did each of the runners pass something in the marathon?
+Lee:", Every runner passed a checkpoint.
+C79-D2-target,C79,D2,"Dana: Did all the runners pass anything in the marathon?
+Lee:", Every runner passed a checkpoint.
+C79-S1-target,C79,S1,"Dana: Was there something that each of the runners passed in the marathon?
+Lee:", Every runner passed a checkpoint.
+C79-S2-target,C79,S2,"Dana: Was there anything that all the runners passed in the marathon?
+Lee:", Every runner passed a checkpoint.
+C80-N-target,C80,N,"Dana: What happened on the back nine?
+Lee:", Every golfer avoided a bunker.
+C80-D1-target,C80,D1,"Dana: Did each of the golfers avoid something on the back nine?
+Lee:", Every golfer avoided a bunker.
+C80-D2-target,C80,D2,"Dana: Did all the golfers avoid anything on the back nine?
+Lee:", Every golfer avoided a bunker.
+C80-S1-target,C80,S1,"Dana: Was there something that each of the golfers avoided on the back nine?
+Lee:", Every golfer avoided a bunker.
+C80-S2-target,C80,S2,"Dana: Was there anything that all the golfers avoided on the back nine?
+Lee:", Every golfer avoided a bunker.
+C81-N-target,C81,N,"Dana: What happened at dawn?
+Lee:", Every surfer caught a wave.
+C81-D1-target,C81,D1,"Dana: Did each of the surfers catch something at dawn?
+Lee:", Every surfer caught a wave.
+C81-D2-target,C81,D2,"Dana: Did all the surfers catch anything at dawn?
+Lee:", Every surfer caught a wave.
+C81-S1-target,C81,S1,"Dana: Was there something that each of the surfers caught at dawn?
+Lee:", Every surfer caught a wave.
+C81-S2-target,C81,S2,"Dana: Was there anything that all the surfers caught at dawn?
+Lee:", Every surfer caught a wave.
+C82-N-target,C82,N,"Dana: What happened at the dock?
+Lee:", Every fisherman patched a net.
+C82-D1-target,C82,D1,"Dana: Did each of the fishermen patch something at the dock?
+Lee:", Every fisherman patched a net.
+C82-D2-target,C82,D2,"Dana: Did all the fishermen patch anything at the dock?
+Lee:", Every fisherman patched a net.
+C82-S1-target,C82,S1,"Dana: Was there something that each of the fishermen patched at the dock?
+Lee:", Every fisherman patched a net.
+C82-S2-target,C82,S2,"Dana: Was there anything that all the fishermen patched at the dock?
+Lee:", Every fisherman patched a net.
+C83-N-target,C83,N,"Dana: What happened at the jamboree?
+Lee:", Every scout pitched a tent.
+C83-D1-target,C83,D1,"Dana: Did each of the scouts pitch something at the jamboree?
+Lee:", Every scout pitched a tent.
+C83-D2-target,C83,D2,"Dana: Did all the scouts pitch anything at the jamboree?
+Lee:", Every scout pitched a tent.
+C83-S1-target,C83,S1,"Dana: Was there something that each of the scouts pitched at the jamboree?
+Lee:", Every scout pitched a tent.
+C83-S2-target,C83,S2,"Dana: Was there anything that all the scouts pitched at the jamboree?
+Lee:", Every scout pitched a tent.
+C84-N-target,C84,N,"Dana: What happened in the national park?
+Lee:", Every ranger patrolled a canyon.
+C84-D1-target,C84,D1,"Dana: Did each of the rangers patrol something in the national park?
+Lee:", Every ranger patrolled a canyon.
+C84-D2-target,C84,D2,"Dana: Did all the rangers patrol anything in the national park?
+Lee:", Every ranger patrolled a canyon.
+C84-S1-target,C84,S1,"Dana: Was there something that each of the rangers patrolled in the national park?
+Lee:", Every ranger patrolled a canyon.
+C84-S2-target,C84,S2,"Dana: Was there anything that all the rangers patrolled in the national park?
+Lee:", Every ranger patrolled a canyon.
+C85-N-target,C85,N,"Dana: What happened before the voyage?
+Lee:", Every captain charted a route.
+C85-D1-target,C85,D1,"Dana: Did each of the captains chart something before the voyage?
+Lee:", Every captain charted a route.
+C85-D2-target,C85,D2,"Dana: Did all the captains chart anything before the voyage?
+Lee:", Every captain charted a route.
+C85-S1-target,C85,S1,"Dana: Was there something that each of the captains charted before the voyage?
+Lee:", Every captain charted a route.
+C85-S2-target,C85,S2,"Dana: Was there anything that all the captains charted before the voyage?
+Lee:", Every captain charted a route.
+C86-N-target,C86,N,"Dana: What happened on the space station?
+Lee:", Every astronaut monitored an experiment.
+C86-D1-target,C86,D1,"Dana: Did each of the astronauts monitor something on the space station?
+Lee:", Every astronaut monitored an experiment.
+C86-D2-target,C86,D2,"Dana: Did all the astronauts monitor anything on the space station?
+Lee:", Every astronaut monitored an experiment.
+C86-S1-target,C86,S1,"Dana: Was there something that each of the astronauts monitored on the space station?
+Lee:", Every astronaut monitored an experiment.
+C86-S2-target,C86,S2,"Dana: Was there anything that all the astronauts monitored on the space station?
+Lee:", Every astronaut monitored an experiment.
+C87-N-target,C87,N,"Dana: What happened at the hackathon?
+Lee:", Every programmer debugged a script.
+C87-D1-target,C87,D1,"Dana: Did each of the programmers debug something at the hackathon?
+Lee:", Every programmer debugged a script.
+C87-D2-target,C87,D2,"Dana: Did all the programmers debug anything at the hackathon?
+Lee:", Every programmer debugged a script.
+C87-S1-target,C87,S1,"Dana: Was there something that each of the programmers debugged at the hackathon?
+Lee:", Every programmer debugged a script.
+C87-S2-target,C87,S2,"Dana: Was there anything that all the programmers debugged at the hackathon?
+Lee:", Every programmer debugged a script.
+C88-N-target,C88,N,"Dana: What happened for the client?
+Lee:", Every designer redrew a logo.
+C88-D1-target,C88,D1,"Dana: Did each of the designers redraw something for the client?
+Lee:", Every designer redrew a logo.
+C88-D2-target,C88,D2,"Dana: Did all the designers redraw anything for the client?
+Lee:", Every designer redrew a logo.
+C88-S1-target,C88,S1,"Dana: Was there something that each of the designers redrew for the client?
+Lee:", Every designer redrew a logo.
+C88-S2-target,C88,S2,"Dana: Was there anything that all the designers redrew for the client?
+Lee:", Every designer redrew a logo.
+C89-N-target,C89,N,"Dana: What happened at the bank?
+Lee:", Every analyst audited an account.
+C89-D1-target,C89,D1,"Dana: Did each of the analysts audit something at the bank?
+Lee:", Every analyst audited an account.
+C89-D2-target,C89,D2,"Dana: Did all the analysts audit anything at the bank?
+Lee:", Every analyst audited an account.
+C89-S1-target,C89,S1,"Dana: Was there something that each of the analysts audited at the bank?
+Lee:", Every analyst audited an account.
+C89-S2-target,C89,S2,"Dana: Was there anything that all the analysts audited at the bank?
+Lee:", Every analyst audited an account.
+C90-N-target,C90,N,"Dana: What happened at the board meeting?
+Lee:", Every accountant approved a budget.
+C90-D1-target,C90,D1,"Dana: Did each of the accountants approve something at the board meeting?
+Lee:", Every accountant approved a budget.
+C90-D2-target,C90,D2,"Dana: Did all the accountants approve anything at the board meeting?
+Lee:", Every accountant approved a budget.
+C90-S1-target,C90,S1,"Dana: Was there something that each of the accountants approved at the board meeting?
+Lee:", Every accountant approved a budget.
+C90-S2-target,C90,S2,"Dana: Was there anything that all the accountants approved at the board meeting?
+Lee:", Every accountant approved a budget.
+C91-N-target,C91,N,"Dana: What happened during the boom?
+Lee:", Every banker financed a project.
+C91-D1-target,C91,D1,"Dana: Did each of the bankers finance something during the boom?
+Lee:", Every banker financed a project.
+C91-D2-target,C91,D2,"Dana: Did all the bankers finance anything during the boom?
+Lee:", Every banker financed a project.
+C91-S1-target,C91,S1,"Dana: Was there something that each of the bankers financed during the boom?
+Lee:", Every banker financed a project.
+C91-S2-target,C91,S2,"Dana: Was there anything that all the bankers financed during the boom?
+Lee:", Every banker financed a project.
+C92-N-target,C92,N,"Dana: What happened in the spring?
+Lee:", Every broker advertised a property.
+C92-D1-target,C92,D1,"Dana: Did each of the brokers advertise something in the spring?
+Lee:", Every broker advertised a property.
+C92-D2-target,C92,D2,"Dana: Did all the brokers advertise anything in the spring?
+Lee:", Every broker advertised a property.
+C92-S1-target,C92,S1,"Dana: Was there something that each of the brokers advertised in the spring?
+Lee:", Every broker advertised a property.
+C92-S2-target,C92,S2,"Dana: Was there anything that all the brokers advertised in the spring?
+Lee:", Every broker advertised a property.
+C93-N-target,C93,N,"Dana: What happened over the summer?
+Lee:", Every landlord renovated a flat.
+C93-D1-target,C93,D1,"Dana: Did each of the landlords renovate something over the summer?
+Lee:", Every landlord renovated a flat.
+C93-D2-target,C93,D2,"Dana: Did all the landlords renovate anything over the summer?
+Lee:", Every landlord renovated a flat.
+C93-S1-target,C93,S1,"Dana: Was there something that each of the landlords renovated over the summer?
+Lee:", Every landlord renovated a flat.
+C93-S2-target,C93,S2,"Dana: Was there anything that all the landlords renovated over the summer?
+Lee:", Every landlord renovated a flat.
+C94-N-target,C94,N,"Dana: What happened at the regional forum?
+Lee:", Every mayor endorsed a plan.
+C94-D1-target,C94,D1,"Dana: Did each of the mayors endorse something at the regional forum?
+Lee:", Every mayor endorsed a plan.
+C94-D2-target,C94,D2,"Dana: Did all the mayors endorse anything at the regional forum?
+Lee:", Every mayor endorsed a plan.
+C94-S1-target,C94,S1,"Dana: Was there something that each of the mayors endorsed at the regional forum?
+Lee:", Every mayor endorsed a plan.
+C94-S2-target,C94,S2,"Dana: Was there anything that all the mayors endorsed at the regional forum?
+Lee:", Every mayor endorsed a plan.
+C95-N-target,C95,N,"Dana: What happened at the peace talks?
+Lee:", Every diplomat drafted a treaty.
+C95-D1-target,C95,D1,"Dana: Did each of the diplomats draft something at the peace talks?
+Lee:", Every diplomat drafted a treaty.
+C95-D2-target,C95,D2,"Dana: Did all the diplomats draft anything at the peace talks?
+Lee:", Every diplomat drafted a treaty.
+C95-S1-target,C95,S1,"Dana: Was there something that each of the diplomats drafted at the peace talks?
+Lee:", Every diplomat drafted a treaty.
+C95-S2-target,C95,S2,"Dana: Was there anything that all the diplomats drafted at the peace talks?
+Lee:", Every diplomat drafted a treaty.
+C96-N-target,C96,N,"Dana: What happened in parliament?
+Lee:", Every minister defended a policy.
+C96-D1-target,C96,D1,"Dana: Did each of the ministers defend something in parliament?
+Lee:", Every minister defended a policy.
+C96-D2-target,C96,D2,"Dana: Did all the ministers defend anything in parliament?
+Lee:", Every minister defended a policy.
+C96-S1-target,C96,S1,"Dana: Was there something that each of the ministers defended in parliament?
+Lee:", Every minister defended a policy.
+C96-S2-target,C96,S2,"Dana: Was there anything that all the ministers defended in parliament?
+Lee:", Every minister defended a policy.
+C97-N-target,C97,N,"Dana: What happened in the capital?
+Lee:", Every activist organized a rally.
+C97-D1-target,C97,D1,"Dana: Did each of the activists organize something in the capital?
+Lee:", Every activist organized a rally.
+C97-D2-target,C97,D2,"Dana: Did all the activists organize anything in the capital?
+Lee:", Every activist organized a rally.
+C97-S1-target,C97,S1,"Dana: Was there something that each of the activists organized in the capital?
+Lee:", Every activist organized a rally.
+C97-S2-target,C97,S2,"Dana: Was there anything that all the activists organized in the capital?
+Lee:", Every activist organized a rally.
+C98-N-target,C98,N,"Dana: What happened at the community center?
+Lee:", Every volunteer painted a fence.
+C98-D1-target,C98,D1,"Dana: Did each of the volunteers paint something at the community center?
+Lee:", Every volunteer painted a fence.
+C98-D2-target,C98,D2,"Dana: Did all the volunteers paint anything at the community center?
+Lee:", Every volunteer painted a fence.
+C98-S1-target,C98,S1,"Dana: Was there something that each of the volunteers painted at the community center?
+Lee:", Every volunteer painted a fence.
+C98-S2-target,C98,S2,"Dana: Was there anything that all the volunteers painted at the community center?
+Lee:", Every volunteer painted a fence.
+C99-N-target,C99,N,"Dana: What happened at the agency?
+Lee:", Every intern proofread a report.
+C99-D1-target,C99,D1,"Dana: Did each of the interns proofread something at the agency?
+Lee:", Every intern proofread a report.
+C99-D2-target,C99,D2,"Dana: Did all the interns proofread anything at the agency?
+Lee:", Every intern proofread a report.
+C99-S1-target,C99,S1,"Dana: Was there something that each of the interns proofread at the agency?
+Lee:", Every intern proofread a report.
+C99-S2-target,C99,S2,"Dana: Was there anything that all the interns proofread at the agency?
+Lee:", Every intern proofread a report.
+C100-N-target,C100,N,"Dana: What happened at the end of term?
+Lee:", Every professor graded an essay.
+C100-D1-target,C100,D1,"Dana: Did each of the professors grade something at the end of term?
+Lee:", Every professor graded an essay.
+C100-D2-target,C100,D2,"Dana: Did all the professors grade anything at the end of term?
+Lee:", Every professor graded an essay.
+C100-S1-target,C100,S1,"Dana: Was there something that each of the professors graded at the end of term?
+Lee:", Every professor graded an essay.
+C100-S2-target,C100,S2,"Dana: Was there anything that all the professors graded at the end of term?
+Lee:", Every professor graded an essay.
+C101-N-target,C101,N,"Dana: What happened during the fieldwork?
+Lee:", Every linguist transcribed a recording.
+C101-D1-target,C101,D1,"Dana: Did each of the linguists transcribe something during the fieldwork?
+Lee:", Every linguist transcribed a recording.
+C101-D2-target,C101,D2,"Dana: Did all the linguists transcribe anything during the fieldwork?
+Lee:", Every linguist transcribed a recording.
+C101-S1-target,C101,S1,"Dana: Was there something that each of the linguists transcribed during the fieldwork?
+Lee:", Every linguist transcribed a recording.
+C101-S2-target,C101,S2,"Dana: Was there anything that all the linguists transcribed during the fieldwork?
+Lee:", Every linguist transcribed a recording.
+C102-N-target,C102,N,"Dana: What happened at the excavation?
+Lee:", Every historian dated a scroll.
+C102-D1-target,C102,D1,"Dana: Did each of the historians date something at the excavation?
+Lee:", Every historian dated a scroll.
+C102-D2-target,C102,D2,"Dana: Did all the historians date anything at the excavation?
+Lee:", Every historian dated a scroll.
+C102-S1-target,C102,S1,"Dana: Was there something that each of the historians dated at the excavation?
+Lee:", Every historian dated a scroll.
+C102-S2-target,C102,S2,"Dana: Was there anything that all the historians dated at the excavation?
+Lee:", Every historian dated a scroll.
+C103-N-target,C103,N,"Dana: What happened at the dig?
+Lee:", Every archaeologist restored a mosaic.
+C103-D1-target,C103,D1,"Dana: Did each of the archaeologists restore something at the dig?
+Lee:", Every archaeologist restored a mosaic.
+C103-D2-target,C103,D2,"Dana: Did all the archaeologists restore anything at the dig?
+Lee:", Every archaeologist restored a mosaic.
+C103-S1-target,C103,S1,"Dana: Was there something that each of the archaeologists restored at the dig?
+Lee:", Every archaeologist restored a mosaic.
+C103-S2-target,C103,S2,"Dana: Was there anything that all the archaeologists restored at the dig?
+Lee:", Every archaeologist restored a mosaic.
+C104-N-target,C104,N,"Dana: What happened in the chemistry lab?
+Lee:", Every chemist heated a flask.
+C104-D1-target,C104,D1,"Dana: Did each of the chemists heat something in the chemistry lab?
+Lee:", Every chemist heated a flask.
+C104-D2-target,C104,D2,"Dana: Did all the chemists heat anything in the chemistry lab?
+Lee:", Every chemist heated a flask.
+C104-S1-target,C104,S1,"Dana: Was there something that each of the chemists heated in the chemistry lab?
+Lee:", Every chemist heated a flask.
+C104-S2-target,C104,S2,"Dana: Was there anything that all the chemists heated in the chemistry lab?
+Lee:", Every chemist heated a flask.
+C105-N-target,C105,N,"Dana: What happened at the institute?
+Lee:", Every biologist sequenced a genome.
+C105-D1-target,C105,D1,"Dana: Did each of the biologists sequence something at the institute?
+Lee:", Every biologist sequenced a genome.
+C105-D2-target,C105,D2,"Dana: Did all the biologists sequence anything at the institute?
+Lee:", Every biologist sequenced a genome.
+C105-S1-target,C105,S1,"Dana: Was there something that each of the biologists sequenced at the institute?
+Lee:", Every biologist sequenced a genome.
+C105-S2-target,C105,S2,"Dana: Was there anything that all the biologists sequenced at the institute?
+Lee:", Every biologist sequenced a genome.
+C106-N-target,C106,N,"Dana: What happened at the collider?
+Lee:", Every physicist calibrated a detector.
+C106-D1-target,C106,D1,"Dana: Did each of the physicists calibrate something at the collider?
+Lee:", Every physicist calibrated a detector.
+C106-D2-target,C106,D2,"Dana: Did all the physicists calibrate anything at the collider?
+Lee:", Every physicist calibrated a detector.
+C106-S1-target,C106,S1,"Dana: Was there something that each of the physicists calibrated at the collider?
+Lee:", Every physicist calibrated a detector.
+C106-S2-target,C106,S2,"Dana: Was there anything that all the physicists calibrated at the collider?
+Lee:", Every physicist calibrated a detector.
+C107-N-target,C107,N,"Dana: What happened at the seminar?
+Lee:", Every mathematician proved a theorem.
+C107-D1-target,C107,D1,"Dana: Did each of the mathematicians prove something at the seminar?
+Lee:", Every mathematician proved a theorem.
+C107-D2-target,C107,D2,"Dana: Did all the mathematicians prove anything at the seminar?
+Lee:", Every mathematician proved a theorem.
+C107-S1-target,C107,S1,"Dana: Was there something that each of the mathematicians proved at the seminar?
+Lee:", Every mathematician proved a theorem.
+C107-S2-target,C107,S2,"Dana: Was there anything that all the mathematicians proved at the seminar?
+Lee:", Every mathematician proved a theorem.
+C108-N-target,C108,N,"Dana: What happened at the colloquium?
+Lee:", Every philosopher attacked an argument.
+C108-D1-target,C108,D1,"Dana: Did each of the philosophers attack something at the colloquium?
+Lee:", Every philosopher attacked an argument.
+C108-D2-target,C108,D2,"Dana: Did all the philosophers attack anything at the colloquium?
+Lee:", Every philosopher attacked an argument.
+C108-S1-target,C108,S1,"Dana: Was there something that each of the philosophers attacked at the colloquium?
+Lee:", Every philosopher attacked an argument.
+C108-S2-target,C108,S2,"Dana: Was there anything that all the philosophers attacked at the colloquium?
+Lee:", Every philosopher attacked an argument.
+C109-N-target,C109,N,"Dana: What happened at the retreat?
+Lee:", Every novelist revised a chapter.
+C109-D1-target,C109,D1,"Dana: Did each of the novelists revise something at the retreat?
+Lee:", Every novelist revised a chapter.
+C109-D2-target,C109,D2,"Dana: Did all the novelists revise anything at the retreat?
+Lee:", Every novelist revised a chapter.
+C109-S1-target,C109,S1,"Dana: Was there something that each of the novelists revised at the retreat?
+Lee:", Every novelist revised a chapter.
+C109-S2-target,C109,S2,"Dana: Was there anything that all the novelists revised at the retreat?
+Lee:", Every novelist revised a chapter.
+C110-N-target,C110,N,"Dana: What happened last winter?
+Lee:", Every journalist investigated a scandal.
+C110-D1-target,C110,D1,"Dana: Did each of the journalists investigate something last winter?
+Lee:", Every journalist investigated a scandal.
+C110-D2-target,C110,D2,"Dana: Did all the journalists investigate anything last winter?
+Lee:", Every journalist investigated a scandal.
+C110-S1-target,C110,S1,"Dana: Was there something that each of the journalists investigated last winter?
+Lee:", Every journalist investigated a scandal.
+C110-S2-target,C110,S2,"Dana: Was there anything that all the journalists investigated last winter?
+Lee:", Every journalist investigated a scandal.
+C111-N-target,C111,N,"Dana: What happened at the trade fair?
+Lee:", Every publisher promoted a memoir.
+C111-D1-target,C111,D1,"Dana: Did each of the publishers promote something at the trade fair?
+Lee:", Every publisher promoted a memoir.
+C111-D2-target,C111,D2,"Dana: Did all the publishers promote anything at the trade fair?
+Lee:", Every publisher promoted a memoir.
+C111-S1-target,C111,S1,"Dana: Was there something that each of the publishers promoted at the trade fair?
+Lee:", Every publisher promoted a memoir.
+C111-S2-target,C111,S2,"Dana: Was there anything that all the publishers promoted at the trade fair?
+Lee:", Every publisher promoted a memoir.
+C112-N-target,C112,N,"Dana: What happened at the club?
+Lee:", Every comedian told a joke.
+C112-D1-target,C112,D1,"Dana: Did each of the comedians tell something at the club?
+Lee:", Every comedian told a joke.
+C112-D2-target,C112,D2,"Dana: Did all the comedians tell anything at the club?
+Lee:", Every comedian told a joke.
+C112-S1-target,C112,S1,"Dana: Was there something that each of the comedians told at the club?
+Lee:", Every comedian told a joke.
+C112-S2-target,C112,S2,"Dana: Was there anything that all the comedians told at the club?
+Lee:", Every comedian told a joke.
+C113-N-target,C113,N,"Dana: What happened at the show?
+Lee:", Every magician revealed a trick.
+C113-D1-target,C113,D1,"Dana: Did each of the magicians reveal something at the show?
+Lee:", Every magician revealed a trick.
+C113-D2-target,C113,D2,"Dana: Did all the magicians reveal anything at the show?
+Lee:", Every magician revealed a trick.
+C113-S1-target,C113,S1,"Dana: Was there something that each of the magicians revealed at the show?
+Lee:", Every magician revealed a trick.
+C113-S2-target,C113,S2,"Dana: Was there anything that all the magicians revealed at the show?
+Lee:", Every magician revealed a trick.
+C114-N-target,C114,N,"Dana: What happened at the circus?
+Lee:", Every juggler dropped a torch.
+C114-D1-target,C114,D1,"Dana: Did each of the jugglers drop something at the circus?
+Lee:", Every juggler dropped a torch.
+C114-D2-target,C114,D2,"Dana: Did all the jugglers drop anything at the circus?
+Lee:", Every juggler dropped a torch.
+C114-S1-target,C114,S1,"Dana: Was there something that each of the jugglers dropped at the circus?
+Lee:", Every juggler dropped a torch.
+C114-S2-target,C114,S2,"Dana: Was there anything that all the jugglers dropped at the circus?
+Lee:", Every juggler dropped a torch.
+C115-N-target,C115,N,"Dana: What happened during the finale?
+Lee:", Every acrobat grabbed a rope.
+C115-D1-target,C115,D1,"Dana: Did each of the acrobats grab something during the finale?
+Lee:", Every acrobat grabbed a rope.
+C115-D2-target,C115,D2,"Dana: Did all the acrobats grab anything during the finale?
+Lee:", Every acrobat grabbed a rope.
+C115-S1-target,C115,S1,"Dana: Was there something that each of the acrobats grabbed during the finale?
+Lee:", Every acrobat grabbed a rope.
+C115-S2-target,C115,S2,"Dana: Was there anything that all the acrobats grabbed during the finale?
+Lee:", Every acrobat grabbed a rope.
+C116-N-target,C116,N,"Dana: What happened before the tour?
+Lee:", Every conductor rehearsed a symphony.
+C116-D1-target,C116,D1,"Dana: Did each of the conductors rehearse something before the tour?
+Lee:", Every conductor rehearsed a symphony.
+C116-D2-target,C116,D2,"Dana: Did all the conductors rehearse anything before the tour?
+Lee:", Every conductor rehearsed a symphony.
+C116-S1-target,C116,S1,"Dana: Was there something that each of the conductors rehearsed before the tour?
+Lee:", Every conductor rehearsed a symphony.
+C116-S2-target,C116,S2,"Dana: Was there anything that all the conductors rehearsed before the tour?
+Lee:", Every conductor rehearsed a symphony.
+C117-N-target,C117,N,"Dana: What happened at the quarry?
+Lee:", Every sculptor carved a block.
+C117-D1-target,C117,D1,"Dana: Did each of the sculptors carve something at the quarry?
+Lee:", Every sculptor carved a block.
+C117-D2-target,C117,D2,"Dana: Did all the sculptors carve anything at the quarry?
+Lee:", Every sculptor carved a block.
+C117-S1-target,C117,S1,"Dana: Was there something that each of the sculptors carved at the quarry?
+Lee:", Every sculptor carved a block.
+C117-S2-target,C117,S2,"Dana: Was there anything that all the sculptors carved at the quarry?
+Lee:", Every sculptor carved a block.
+C118-N-target,C118,N,"Dana: What happened at the market?
+Lee:", Every weaver dyed a rug.
+C118-D1-target,C118,D1,"Dana: Did each of the weavers dye something at the market?
+Lee:", Every weaver dyed a rug.
+C118-D2-target,C118,D2,"Dana: Did all the weavers dye anything at the market?
+Lee:", Every weaver dyed a rug.
+C118-S1-target,C118,S1,"Dana: Was there something that each of the weavers dyed at the market?
+Lee:", Every weaver dyed a rug.
+C118-S2-target,C118,S2,"Dana: Was there anything that all the weavers dyed at the market?
+Lee:", Every weaver dyed a rug.
+C119-N-target,C119,N,"Dana: What happened in the hills?
+Lee:", Every shepherd mended a wall.
+C119-D1-target,C119,D1,"Dana: Did each of the shepherds mend something in the hills?
+Lee:", Every shepherd mended a wall.
+C119-D2-target,C119,D2,"Dana: Did all the shepherds mend anything in the hills?
+Lee:", Every shepherd mended a wall.
+C119-S1-target,C119,S1,"Dana: Was there something that each of the shepherds mended in the hills?
+Lee:", Every shepherd mended a wall.
+C119-S2-target,C119,S2,"Dana: Was there anything that all the shepherds mended in the hills?
+Lee:", Every shepherd mended a wall.
+C120-N-target,C120,N,"Dana: What happened at the pit?
+Lee:", Every miner widened a tunnel.
+C120-D1-target,C120,D1,"Dana: Did each of the miners widen something at the pit?
+Lee:", Every miner widened a tunnel.
+C120-D2-target,C120,D2,"Dana: Did all the miners widen anything at the pit?
+Lee:", Every miner widened a tunnel.
+C120-S1-target,C120,S1,"Dana: Was there something that each of the miners widened at the pit?
+Lee:", Every miner widened a tunnel.
+C120-S2-target,C120,S2,"Dana: Was there anything that all the miners widened at the pit?
+Lee:", Every miner widened a tunnel.

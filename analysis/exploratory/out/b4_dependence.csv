@@ -1,0 +1,7 @@
+model,quantity,lag1_autocorrelation,p_lag1,spearman_dprior_dq_src,p_spearman,dependent
+llama3,d_prior,0.160280,0.074493,0.056421,0.537046,False
+llama3,d_specific,-0.094618,0.306769,0.056421,0.537046,False
+qwen2.5,d_prior,0.070122,0.430757,0.040392,0.662434,False
+qwen2.5,d_specific,0.172106,0.057894,0.040392,0.662434,False
+gemma3,d_prior,0.171253,0.054995,0.030780,0.736526,False
+gemma3,d_specific,0.047800,0.597740,0.030780,0.736526,False

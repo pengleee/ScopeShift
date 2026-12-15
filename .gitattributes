@@ -1,0 +1,2 @@
+# Preserve imported PDFs byte-for-byte and avoid text diffs or normalization.
+*.pdf binary

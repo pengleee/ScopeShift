@@ -1,0 +1,7 @@
+model,format,admitted,cells,spearman_rho,p
+llama3,raw,True,430,0.020360,0.673755
+qwen2.5,raw,True,437,0.018441,0.700655
+gemma3,raw,True,414,-0.192837,0.000079
+llama3,chat,True,482,0.193602,0.000019
+qwen2.5,chat,True,517,0.282518,0.000000
+gemma3,chat,False,543,0.053218,0.215672

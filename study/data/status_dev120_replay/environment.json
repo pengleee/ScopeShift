@@ -1,0 +1,80 @@
+{
+ "run": "status_dev120_replay",
+ "purpose": "F1 technical replay only",
+ "replay_of": "status_dev120",
+ "study1_material_selector": "conf",
+ "start_utc": "2026-11-17T08:46:34.162932+00:00",
+ "command": [
+  "python3",
+  "-u",
+  "study/src/run.py",
+  "--split",
+  "conf",
+  "--design",
+  "status",
+  "--run",
+  "status_dev120_replay",
+  "--models",
+  "llama3",
+  "qwen2.5",
+  "gemma3",
+  "--formats",
+  "raw",
+  "--gpu-layers",
+  "99"
+ ],
+ "hardware": [
+  "hw.model: Mac16,7",
+  "hw.memsize: 51539607552",
+  "hw.ncpu: 14"
+ ],
+ "platform_build": "26A434",
+ "runtime_flags": {
+  "context": 2048,
+  "parallel": 1,
+  "offline": true,
+  "cache_prompt": true,
+  "seed": 0,
+  "top_logprobs_first_request": 256
+ },
+ "materials_sha256": "32e25d41cc2392773f09506e8776d2be5f8be736683140f9188e9af9ce3cc110",
+ "trial_plan_sha256": "6c5afc7d7f9161aa16d97382efe98f7521da194f9049ab07a08bb8da07b6ce61",
+ "trial_plan_serialization": "materials.status_trials(conf); json.dumps(sort_keys=True,separators=(comma,colon)); UTF-8",
+ "study1_bounds_source_sha256": "d17d922e86b0bec0ca1afa538ab26b8d76ae2e61e4b3554383a3b096f99410ca",
+ "preflight": {
+  "checked_at_utc": "2026-11-17T07:33:30.264883+00:00",
+  "platform": "macOS-27.0.1-x86_64-i386-64bit",
+  "macos": "27.0.1",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:28:27) [Clang 14.0.6 ]",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.2",
+  "server": "/Applications/Ollama.app/Contents/Resources/llama-server",
+  "server_arch": "arm64",
+  "gpu_layers": 99,
+  "server_sha256": "3806b140070f86d9fb4ab6eb90bebeda995bcba313a17590d34d3332d406e951",
+  "weights": {
+   "llama3": {
+    "ollama_name": "llama3:latest",
+    "sha256": "6a0746a1ec1aef3e7ec53868f220ff6e389f6f8ef87a01d77c96807de94ca2aa",
+    "bytes": 4661211424,
+    "build": "b1-6c01da627",
+    "vocab_size": 128256
+   },
+   "qwen2.5": {
+    "ollama_name": "qwen2.5:7b-instruct-q4_K_M",
+    "sha256": "2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+    "bytes": 4683073952,
+    "build": "b1-6c01da627",
+    "vocab_size": 152064
+   },
+   "gemma3": {
+    "ollama_name": "gemma3:12b",
+    "sha256": "13576eb6dd8d9d04b4da04d015ff343968628d3c2984195569d9d3585651d4f1",
+    "bytes": 7309830496,
+    "build": "b1-6c01da627",
+    "vocab_size": 262145
+   }
+  }
+ }
+}

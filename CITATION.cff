@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "ScopeShift: code, materials and raw records for 'Preceding Questions Shift Continuation Preferences after Scope-Ambiguous Sentences in Language Models'"
+type: software
+authors:
+  - family-names: Li
+    given-names: Peng
+    orcid: "https://orcid.org/0009-0001-5334-7118"
+version: "1.0"
+repository-code: "https://github.com/pengleee/ScopeShift"
+keywords:
+  - quantifier scope
+  - question under discussion
+  - language models
+  - continuation probabilities
+license: MIT
+# Data, materials and text: CC BY 4.0 (LICENSE-data).
+preferred-citation:
+  type: report
+  title: "Preceding Questions Shift Continuation Preferences after Scope-Ambiguous Sentences in Language Models"
+  authors:
+    - family-names: Li
+      given-names: Peng
+      orcid: "https://orcid.org/0009-0001-5334-7118"
+  year: 2026
+  month: 12

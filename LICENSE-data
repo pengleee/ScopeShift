@@ -1,0 +1,20 @@
+Data, materials and text: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Peng Li
+
+The item tables, raw trial records and analysis results (study/materials/,
+study/data/, study/results/, analysis/exploratory/out/) and the documentation
+files (*.md) are licensed
+under the Creative Commons Attribution 4.0 International License.
+
+You may share and adapt them for any purpose, provided you give appropriate
+credit, provide a link to the license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+Code (all *.py and *.sh files) is licensed under the MIT License (LICENSE).
+
+The raw records contain outputs of Llama 3, Qwen2.5 and Gemma 3. Records produced
+with Llama 3 may be subject to the Meta Llama 3 Community License, including its
+restriction on using model outputs to improve other large language models.
